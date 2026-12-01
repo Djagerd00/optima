@@ -1,0 +1,748 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OPTIMA</string>
+    <string name="app_name_caps">OPTIMA</string>
+    <string name="app_name_full">OPTIMA — Smart Phone Optimizer</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_clean">Clean</string>
+    <string name="nav_performance">Performance</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_profile">Profile</string>
+    <string name="action_add">Add</string>
+    <string name="action_all">All</string>
+    <string name="action_back">Back</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_grant">Allow</string>
+    <string name="action_manage">Manage</string>
+    <string name="action_move_to_trash">Move to trash</string>
+    <string name="action_open">Open</string>
+    <string name="action_remove">Remove</string>
+    <string name="action_save">Save</string>
+    <string name="action_select_all">Select all</string>
+    <string name="action_send">Send</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_share">Share</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_uninstall">Uninstall</string>
+    <string name="value_available">%1$s available</string>
+    <string name="value_free">%1$s free</string>
+    <string name="value_free_of_total">%1$s free of %2$s</string>
+    <string name="value_of_total">%1$s of %2$s</string>
+    <string name="value_ma">%1$d mA</string>
+    <string name="value_mah">%1$d mAh</string>
+    <string name="value_pct_per_hour">%1$s%%/h</string>
+    <string name="value_volts">%1$s V</string>
+    <string name="days_value">%1$d days</string>
+    <string name="duration_h_m">%1$d h %2$d min</string>
+    <string name="duration_m">%1$d min</string>
+    <string name="duration_s">%1$d s</string>
+    <string name="count_and_size">Items: %1$d · %2$s</string>
+    <string name="count_only">Items: %1$d</string>
+    <string name="files_count">Files: %1$d</string>
+    <string name="selected_count">Selected: %1$d</string>
+    <string name="more_items">…and %1$d more (included in \"select all\")</string>
+    <string name="not_supported">Not supported</string>
+    <string name="loading_metrics">Reading sensors…</string>
+    <string name="loading_files">Indexing files…</string>
+    <string name="chart_collecting">Collecting live data…</string>
+    <string name="chart_need_history">History appears after a few background measurements (every ~15 min).</string>
+    <string name="live_2min">Live, last 2 minutes</string>
+    <string name="history_24h">Last 24 hours</string>
+    <string name="deleting">Deleting…</string>
+    <string name="channel_monitor">Game monitoring</string>
+    <string name="channel_monitor_desc">Live temperature and memory during a game session</string>
+    <string name="channel_alerts">Overheating alerts</string>
+    <string name="channel_alerts_desc">Warns when the device gets too hot</string>
+    <string name="channel_reports">Weekly reports</string>
+    <string name="channel_reports_desc">A short summary of the week</string>
+    <string name="notif_game_title">Game Mode is on</string>
+    <string name="notif_game_starting">Starting monitoring…</string>
+    <string name="notif_game_text">%1$.1f°C · free RAM %2$d%% · battery %3$d%%</string>
+    <string name="notif_game_stop">End session</string>
+    <string name="notif_overheat_title">Device is overheating</string>
+    <string name="notif_overheat_text">Battery temperature is %1$.1f°C. Give the phone a break and remove the case.</string>
+    <string name="notif_weekly_title">Your weekly OPTIMA report</string>
+    <string name="notif_weekly_text">Freed: %1$s · scans: %2$d · max temperature: %3$.1f°C</string>
+    <string name="notif_weekly_text_no_temp">Freed: %1$s · scans: %2$d</string>
+    <string name="dashboard_full_scan">Full scan</string>
+    <string name="dashboard_last_scan">Last scan: %1$s · found %2$s</string>
+    <string name="dashboard_never_scanned">No scans yet — start with a full scan</string>
+    <string name="dashboard_tools">Tools</string>
+    <string name="dashboard_recommendations">Recommendations</string>
+    <string name="dashboard_analyzing">Analyzing your device…</string>
+    <string name="dashboard_health_index">Health index</string>
+    <string name="dashboard_health_formula" formatted="false">How it is calculated: storage 30% (full score at 25% free), memory 20% (full score at 35% RAM available), battery 25% (health reported by the battery), thermal 25% (battery temperature and Android thermal status). Tap to hide.</string>
+    <string name="grade_excellent">Excellent</string>
+    <string name="grade_good">Good</string>
+    <string name="grade_fair">Fair</string>
+    <string name="grade_poor">Needs attention</string>
+    <string name="factor_storage">Storage</string>
+    <string name="factor_memory">RAM</string>
+    <string name="factor_battery">Battery</string>
+    <string name="factor_thermal">Thermal</string>
+    <string name="metric_storage">Storage</string>
+    <string name="metric_ram">RAM</string>
+    <string name="metric_battery">Battery</string>
+    <string name="metric_temperature">Temperature</string>
+    <string name="tool_privacy">Privacy</string>
+    <string name="tool_game">Game</string>
+    <string name="tool_assistant">Assistant</string>
+    <string name="tool_history">History</string>
+    <string name="thermal_none">Normal</string>
+    <string name="thermal_light">Warm</string>
+    <string name="thermal_moderate">Hot</string>
+    <string name="thermal_severe">Throttling</string>
+    <string name="thermal_critical">Critical</string>
+    <string name="thermal_unsupported">Status n/a</string>
+    <string name="cleaner_title">Cleaning</string>
+    <string name="cleaner_subtitle">Smart Scanner &amp; Storage</string>
+    <string name="tab_scanner">Smart Scanner</string>
+    <string name="tab_storage">Storage</string>
+    <string name="storage_used">used</string>
+    <string name="scanner_intro">Finds large files, duplicates, old downloads, leftover APK installers, temporary files and caches. Nothing is deleted without your confirmation.</string>
+    <string name="scanner_start">Start scan</string>
+    <string name="scanner_files_indexed">files: %1$d</string>
+    <string name="stage_indexing">Indexing files…</string>
+    <string name="stage_analyzing">Analyzing…</string>
+    <string name="stage_duplicates">Comparing files for duplicates…</string>
+    <string name="stage_cache">Measuring caches…</string>
+    <string name="stage_done">Done</string>
+    <string name="scanner_reclaimable">Can be freed</string>
+    <string name="scanner_files_checked">Files checked</string>
+    <string name="scanner_duration">Scan time</string>
+    <string name="scanner_scanned_at">Scanned</string>
+    <string name="scanner_media_only_note">Limited mode: only photos, videos and audio were scanned.</string>
+    <string name="scanner_rescan">Scan again</string>
+    <string name="scanner_nothing_found">Nothing found: %1$s.</string>
+    <string name="scanner_temp_need_full">Temporary files, logs and empty folders are visible only with \"All files access\".</string>
+    <string name="junk_large">Large files</string>
+    <string name="junk_large_desc">Your own content (videos, archives…). Review before deleting — this is not junk by itself.</string>
+    <string name="junk_duplicates">Duplicates</string>
+    <string name="junk_duplicates_desc">Identical files. Selecting the section keeps the oldest copy (likely the original). Confirmed = full content match; probable = size and partial content match.</string>
+    <string name="junk_old_downloads">Old downloads</string>
+    <string name="junk_old_downloads_desc">Files in Download that have not changed for a long time (configurable in Settings).</string>
+    <string name="junk_apks">APK installers</string>
+    <string name="junk_apks_desc">Installation packages. After the app is installed they are usually no longer needed.</string>
+    <string name="junk_temp">Temporary files</string>
+    <string name="junk_temp_desc">Unfinished downloads (.part, .crdownload), .tmp files and editor leftovers.</string>
+    <string name="junk_thumbnails">Thumbnail cache</string>
+    <string name="junk_thumbnails_desc">Gallery thumbnails in .thumbnails folders. Gallery apps recreate them when needed.</string>
+    <string name="junk_logs">Log files</string>
+    <string name="junk_logs_desc">Diagnostic .log files left by apps.</string>
+    <string name="junk_empty_folders">Empty folders</string>
+    <string name="junk_empty_folders_desc">Folders with nothing inside. Standard Android folders are never suggested.</string>
+    <string name="dup_group_confirmed">Confirmed: %1$d copies of %2$s</string>
+    <string name="dup_group_probable">Probable: %1$d copies of %2$s</string>
+    <string name="dup_original">Original — will be kept</string>
+    <string name="cache_title">Cache</string>
+    <string name="cache_own">OPTIMA cache</string>
+    <string name="cache_clear_own">Clear OPTIMA cache</string>
+    <string name="cache_other">Other apps\' cache</string>
+    <string name="cache_other_note">Android does not let third-party apps delete other apps\' caches. You can clear them with the system tool or per app in its settings.</string>
+    <string name="cache_grant_usage">Allow usage access to measure</string>
+    <string name="cache_system_clear">Clear all caches (system dialog)</string>
+    <string name="cache_open_storage">Open system storage tool</string>
+    <string name="confirm_delete_title">Delete selected?</string>
+    <string name="confirm_delete_direct">%1$d items (%2$s) will be deleted permanently. This cannot be undone.</string>
+    <string name="confirm_delete_trash">%1$d items (%2$s) will be moved to the system trash. They can be restored for 30 days; space is freed when the trash is emptied.</string>
+    <string name="confirm_delete_system">%1$d items (%2$s). Android will show its own confirmation dialog next.</string>
+    <string name="msg_deleted">Deleted: %1$d · freed %2$s</string>
+    <string name="msg_deleted_partial">Deleted: %1$d (%2$s). Could not delete: %3$d</string>
+    <string name="msg_trashed">Moved to trash: %1$d (%2$s)</string>
+    <string name="msg_folders_removed">Empty folders removed: %1$d</string>
+    <string name="msg_delete_nothing">Nothing was deleted</string>
+    <string name="msg_delete_cancelled">Cancelled — nothing was changed</string>
+    <string name="msg_delete_not_allowed">These files cannot be deleted with the current storage access</string>
+    <string name="msg_delete_failed">Deletion failed</string>
+    <string name="msg_scan_failed">Scan failed. Please try again.</string>
+    <string name="msg_own_cache_cleared">OPTIMA cache cleared: %1$s</string>
+    <string name="msg_system_cache_cleared">Free space increased by %1$s</string>
+    <string name="storage_access_title">Access to files is needed</string>
+    <string name="storage_access_text">Media access lets OPTIMA analyze photos, videos and audio. Optional \"All files access\" adds documents, downloads, temporary files and empty folders. Files are analyzed on the device only.</string>
+    <string name="storage_access_text_legacy">OPTIMA needs storage permission to find large files, duplicates and junk. Files are analyzed on the device only.</string>
+    <string name="storage_grant_media">Allow media</string>
+    <string name="storage_grant">Allow access</string>
+    <string name="storage_grant_full">All files access</string>
+    <string name="storage_limited_title">Limited mode</string>
+    <string name="storage_limited_text">Only photos, videos and audio are visible. Allow \"All files access\" to analyze documents, downloads, temporary files and empty folders.</string>
+    <string name="storage_analyze">Analyze storage</string>
+    <string name="storage_analyzing">Indexing files: %1$d</string>
+    <string name="storage_categories">Categories</string>
+    <string name="storage_folders">Folders</string>
+    <string name="storage_no_folders">No folders found</string>
+    <string name="storage_indexed_at">Indexed %1$s · files: %2$d</string>
+    <string name="storage_truncated">Index limited to 250,000 files</string>
+    <string name="storage_reanalyze">Analyze again</string>
+    <string name="storage_used_of">%1$s used of %2$s</string>
+    <string name="storage_system_apps">System, apps &amp; other (estimate)</string>
+    <string name="cat_images">Photos</string>
+    <string name="cat_videos">Videos</string>
+    <string name="cat_audio">Audio</string>
+    <string name="cat_documents">Documents</string>
+    <string name="cat_archives">Archives</string>
+    <string name="cat_apks">APK files</string>
+    <string name="cat_other">Other</string>
+    <string name="cat_downloads">Downloads</string>
+    <string name="files_title">Files</string>
+    <string name="files_empty_title">No files here</string>
+    <string name="files_empty_text">Nothing matches this category or folder.</string>
+    <string name="sort_largest">Largest</string>
+    <string name="sort_smallest">Smallest</string>
+    <string name="sort_newest">Newest</string>
+    <string name="sort_oldest">Oldest</string>
+    <string name="sort_by_name">Name</string>
+    <string name="sort_by_size">Size</string>
+    <string name="sort_install_date">Install date</string>
+    <string name="sort_last_used">Last used</string>
+    <string name="performance_title">Performance</string>
+    <string name="performance_subtitle">RAM, CPU, temperature, battery</string>
+    <string name="tab_system">System</string>
+    <string name="tab_battery">Battery</string>
+    <string name="ram_title">Memory (RAM)</string>
+    <string name="ram_used">Used</string>
+    <string name="ram_available">Available</string>
+    <string name="ram_total">Total RAM</string>
+    <string name="ram_threshold">Low-memory threshold</string>
+    <string name="ram_swap">Swap / ZRAM used</string>
+    <string name="ram_low_memory">Android reports low memory: background apps are being closed.</string>
+    <string name="cpu_title">Processor</string>
+    <string name="cpu_soc">Chipset</string>
+    <string name="cpu_cores">Cores</string>
+    <string name="cpu_clusters">Clusters</string>
+    <string name="cpu_abi">Architecture</string>
+    <string name="cpu_governor">Governor</string>
+    <string name="cpu_freq_load">Frequency load</string>
+    <string name="cpu_bars_hint">Bars: current frequency of each core relative to its maximum (labels in MHz).</string>
+    <string name="cpu_freq_unavailable_title">Core frequencies are hidden</string>
+    <string name="cpu_freq_unavailable_text">This device restricts access to CPU frequency files. Static processor information is still shown.</string>
+    <string name="cpu_load_note">Since Android 8 apps cannot read system-wide CPU usage (/proc/stat). OPTIMA shows real core frequencies instead — a reliable sign of how hard the CPU is working.</string>
+    <string name="thermal_title">Thermal status</string>
+    <string name="thermal_battery">Battery temperature</string>
+    <string name="thermal_headroom" formatted="false">Thermal load (100% = throttling)</string>
+    <string name="thermal_headroom_hint">Android\'s own forecast of how close the device is to slowing down because of heat.</string>
+    <string name="thermal_sensors">CPU sensors</string>
+    <string name="thermal_sensors_unavailable">CPU temperature sensors are not accessible on this device; the battery temperature is used.</string>
+    <string name="booster_title">Why there is no \"RAM booster\"</string>
+    <string name="booster_text">Android manages RAM itself: free RAM is wasted RAM, and killing apps makes them restart and drain more battery. OPTIMA does not fake \"boosting\". If an app misbehaves, stop it in its system settings.</string>
+    <string name="booster_recent">Recently active apps</string>
+    <string name="booster_no_recent">No app activity in the last 3 hours.</string>
+    <string name="booster_last_used">Last active at %1$s</string>
+    <string name="battery_charging">Charging</string>
+    <string name="battery_discharging">On battery</string>
+    <string name="battery_full">Fully charged</string>
+    <string name="battery_not_charging">Not charging</string>
+    <string name="battery_unknown">Status unknown</string>
+    <string name="plug_ac">Wall charger</string>
+    <string name="plug_usb">USB</string>
+    <string name="plug_wireless">Wireless charging</string>
+    <string name="plug_dock">Dock</string>
+    <string name="plug_unknown">Power source</string>
+    <string name="battery_time_to_full">Full in ~%1$s</string>
+    <string name="battery_saver_on">Battery Saver is on</string>
+    <string name="battery_saver_off">Battery Saver is off</string>
+    <string name="battery_temp">Temperature</string>
+    <string name="battery_voltage">Voltage</string>
+    <string name="battery_current">Current</string>
+    <string name="battery_current_hint">+ charging / − discharging</string>
+    <string name="battery_health">Health</string>
+    <string name="battery_technology">Technology</string>
+    <string name="battery_cycles">Charge cycles</string>
+    <string name="battery_charge_counter">Remaining charge</string>
+    <string name="battery_estimated_capacity">Estimated full capacity</string>
+    <string name="battery_capacity_unknown">Not reported</string>
+    <string name="battery_design_capacity">Design capacity</string>
+    <string name="battery_capacity_health">Capacity vs design</string>
+    <string name="battery_capacity_note" formatted="false">Full capacity is estimated from the fuel gauge (remaining charge ÷ level). Accuracy depends on the manufacturer; values above 15% charge are the most reliable.</string>
+    <string name="battery_set_design">Set design capacity</string>
+    <string name="battery_design_hint">Enter the capacity from the phone\'s specifications to estimate battery wear.</string>
+    <string name="battery_level_chart">Battery level</string>
+    <string name="battery_temp_chart">Battery temperature</string>
+    <string name="battery_stats_7d">Charging statistics (7 days)</string>
+    <string name="battery_stats_collecting">OPTIMA records the battery every ~15 minutes in the background. Statistics appear after about an hour of data.</string>
+    <string name="battery_sessions">Charging sessions</string>
+    <string name="battery_avg_charge_speed">Average charging speed</string>
+    <string name="battery_avg_drain">Average discharge</string>
+    <string name="battery_full_charges" formatted="false">Charged to 100%</string>
+    <string name="battery_deep_discharges" formatted="false">Dropped below 15%</string>
+    <string name="battery_max_temp">Max temperature</string>
+    <string name="battery_max_charging_temp">Max temperature while charging</string>
+    <string name="battery_samples">Measurements</string>
+    <string name="battery_usage">Battery usage</string>
+    <string name="battery_saver">Battery Saver</string>
+    <string name="health_good">Good</string>
+    <string name="health_overheat">Overheated</string>
+    <string name="health_dead">Dead</string>
+    <string name="health_over_voltage">Over-voltage</string>
+    <string name="health_cold">Too cold</string>
+    <string name="health_failure">Failure</string>
+    <string name="health_unknown">Unknown</string>
+    <string name="apps_title">Apps</string>
+    <string name="apps_subtitle">Manager &amp; Privacy Center</string>
+    <string name="tab_apps">Installed</string>
+    <string name="tab_privacy">Privacy</string>
+    <string name="usage_banner_title">Show app sizes and usage</string>
+    <string name="usage_banner_text">With Usage Access OPTIMA can show real app, data and cache sizes and find apps you have not opened for a month. Without it only the APK size is shown.</string>
+    <string name="apps_search">Search apps</string>
+    <string name="apps_filter_user">Installed</string>
+    <string name="apps_filter_system">System</string>
+    <string name="apps_filter_all">All</string>
+    <string name="apps_filter_unused">Unused 30+ days</string>
+    <string name="apps_loading">Loading apps…</string>
+    <string name="apps_empty">No apps match the filter</string>
+    <string name="apps_count">%1$d apps · %2$s</string>
+    <string name="apps_installed">installed %1$s</string>
+    <string name="apps_last_used">used %1$s</string>
+    <string name="apps_not_used_recently">no recent use recorded</string>
+    <string name="apps_unused_badge">unused</string>
+    <string name="apps_version">Version %1$s (%2$d)</string>
+    <string name="apps_total_size">Total size</string>
+    <string name="apps_size_app">App</string>
+    <string name="apps_size_data">Data</string>
+    <string name="apps_size_cache">Cache</string>
+    <string name="apps_size_apk">APK size</string>
+    <string name="apps_size_note">Allow Usage Access to see data and cache sizes.</string>
+    <string name="apps_install_date">Installed</string>
+    <string name="apps_update_date">Updated</string>
+    <string name="apps_last_used_label">Last used</string>
+    <string name="apps_target_sdk">Target Android API</string>
+    <string name="apps_installer">Installed from</string>
+    <string name="apps_installer_unknown">Unknown / preinstalled</string>
+    <string name="apps_type">Type</string>
+    <string name="apps_type_system">System app</string>
+    <string name="apps_type_user">User app</string>
+    <string name="apps_uninstall_updates">Uninstall updates</string>
+    <string name="apps_system_cannot_uninstall">System apps cannot be uninstalled. You can disable them in the app settings if the manufacturer allows it.</string>
+    <string name="privacy_title">Privacy Center</string>
+    <string name="privacy_analyzing">Checking permissions…</string>
+    <string name="privacy_checked_apps">Apps with sensitive access: %1$d</string>
+    <string name="privacy_issues">Security issues</string>
+    <string name="privacy_method_note">Based on granted permissions and confirmed special access. Risk is a weighted score, not an accusation: messengers legitimately need the camera and microphone.</string>
+    <string name="privacy_security_checks">Device security</string>
+    <string name="privacy_apps_access">App access</string>
+    <string name="privacy_filter_risky">Medium &amp; high risk</string>
+    <string name="privacy_filter_special">Special access</string>
+    <string name="privacy_include_system">Include system apps</string>
+    <string name="privacy_no_apps">No apps in this group</string>
+    <string name="privacy_open_system">Open Android privacy settings</string>
+    <string name="privacy_risk_score">Risk score: %1$d / 100</string>
+    <string name="privacy_granted">Granted permissions</string>
+    <string name="privacy_active_special">Active special access</string>
+    <string name="privacy_requested_special">Requested special access</string>
+    <string name="privacy_requested_hint">Declared by the app; check whether it is enabled</string>
+    <string name="privacy_manage_permissions">Manage permissions</string>
+    <string name="risk_high">High</string>
+    <string name="risk_medium">Medium</string>
+    <string name="risk_low">Low</string>
+    <string name="perm_camera">Camera</string>
+    <string name="perm_microphone">Microphone</string>
+    <string name="perm_location">Location</string>
+    <string name="perm_background_location">Location in background</string>
+    <string name="perm_contacts">Contacts</string>
+    <string name="perm_sms">SMS</string>
+    <string name="perm_call_log">Call log</string>
+    <string name="perm_phone">Phone</string>
+    <string name="perm_sensors">Body sensors &amp; activity</string>
+    <string name="perm_calendar">Calendar</string>
+    <string name="perm_nearby">Nearby devices</string>
+    <string name="perm_media">Photos &amp; media</string>
+    <string name="special_accessibility">Accessibility service</string>
+    <string name="special_notification_listener">Reads notifications</string>
+    <string name="special_device_admin">Device administrator</string>
+    <string name="special_overlay">Display over other apps</string>
+    <string name="special_all_files">All files access</string>
+    <string name="special_install">Install unknown apps</string>
+    <string name="special_write_settings">Modify system settings</string>
+    <string name="special_usage">Usage access</string>
+    <string name="check_screen_lock">Screen lock</string>
+    <string name="check_screen_lock_ok">PIN, pattern or password is set</string>
+    <string name="check_screen_lock_bad">No secure screen lock — anyone can open the phone</string>
+    <string name="check_patch">Security update</string>
+    <string name="check_patch_detail">%1$s · %2$d days ago</string>
+    <string name="check_unknown">Unknown</string>
+    <string name="check_developer">Developer options</string>
+    <string name="check_developer_on">Enabled — turn off if you do not use them</string>
+    <string name="check_usb">USB debugging</string>
+    <string name="check_usb_on">Enabled — a connected computer could control the phone</string>
+    <string name="check_off">Off</string>
+    <string name="check_encryption">Storage encryption</string>
+    <string name="check_encryption_on">Active</string>
+    <string name="check_encryption_off">Not active</string>
+    <string name="check_os">Android version</string>
+    <string name="check_os_detail">Android %1$s (API %2$d)</string>
+    <string name="check_a11y">Third-party accessibility services</string>
+    <string name="check_installers">Apps that may install apps</string>
+    <string name="check_apps_count">Apps: %1$d</string>
+    <string name="game_title">Game Mode</string>
+    <string name="game_profile">Game profile</string>
+    <string name="game_dnd">Do Not Disturb while playing</string>
+    <string name="game_dnd_desc">Priority-only notifications; restored when the session ends</string>
+    <string name="game_needs_access">Needs permission — tap to grant</string>
+    <string name="game_brightness">Maximum brightness</string>
+    <string name="game_brightness_desc">Turns off auto-brightness for the session and restores it afterwards</string>
+    <string name="game_monitor">Monitoring notification</string>
+    <string name="game_monitor_desc">Live temperature, RAM and battery; alert above %1$d°C</string>
+    <string name="game_favorites">My games</string>
+    <string name="game_empty_title">No games yet</string>
+    <string name="game_empty_text">Add the games you play — OPTIMA will prepare the phone and watch the temperature during sessions.</string>
+    <string name="game_add">Add games</string>
+    <string name="game_detected">Game (detected)</string>
+    <string name="game_custom">Added by you</string>
+    <string name="game_play">Play</string>
+    <string name="game_quick_settings">Quick system settings</string>
+    <string name="game_display">Display</string>
+    <string name="game_dnd_settings">Do Not Disturb</string>
+    <string name="game_sound">Sound</string>
+    <string name="game_sessions">Recent sessions</string>
+    <string name="game_session_detail">%1$s · %2$s · max %3$s · battery −%4$d%%</string>
+    <string name="game_honest_note">Game Mode cannot raise CPU/GPU frequencies or \"cool\" the phone — Android does not allow it. It prepares the device (notifications, brightness), monitors heat and tells you when to take a break.</string>
+    <string name="game_active">Session in progress</string>
+    <string name="game_elapsed">Duration</string>
+    <string name="game_max_temp">Max temperature</string>
+    <string name="game_stop">End session</string>
+    <string name="game_readiness">Readiness</string>
+    <string name="game_ready_ok">Ready to play</string>
+    <string name="game_ready_hot">Too hot — let the phone cool down first</string>
+    <string name="game_ready_battery">Low battery — connect the charger</string>
+    <string name="game_ready_ram">Low memory — close heavy apps</string>
+    <string name="game_pick_title">Add games</string>
+    <string name="game_pick_hint">Detected games are shown first. You can add any app.</string>
+    <string name="game_add_selected">Add (%1$d)</string>
+    <string name="assistant_title">AI Assistant</string>
+    <string name="assistant_disclaimer">On-device assistant: it explains your real measurements using built-in expert rules. Nothing is sent anywhere — OPTIMA has no internet permission.</string>
+    <string name="assistant_greeting">I checked your device. Health index: %1$d/100, issues that need attention: %2$d. Here is what matters most right now:</string>
+    <string name="assistant_greeting_no_data">I could not read the device metrics. Please try again.</string>
+    <string name="assistant_thinking">Analyzing…</string>
+    <string name="assistant_hint">Ask about storage, heat, battery…</string>
+    <string name="assistant_not_understood">I analyze storage, heat, battery, speed and security. Pick a topic below or ask, for example, \"Why does my phone get hot?\"</string>
+    <string name="assistant_topic_ok">No problems found on this topic. 👍</string>
+    <string name="q_plan">Where do I start?</string>
+    <string name="q_storage">How to free up space?</string>
+    <string name="q_heat">Why does it get hot?</string>
+    <string name="q_battery">Why does the battery drain?</string>
+    <string name="q_slow">Why is it slow?</string>
+    <string name="q_security">Is my phone secure?</string>
+    <string name="intro_storage">Free space: %1$s of %2$s (%3$d%%).</string>
+    <string name="intro_storage_scan">The last scan found %1$s of likely unneeded data.</string>
+    <string name="intro_heat">Battery temperature is %1$s, Android thermal status: %2$s.</string>
+    <string name="intro_battery">Battery level %1$d%%, temperature %2$s.</string>
+    <string name="intro_battery_rate">Average discharge over 7 days: %1$s%%/h.</string>
+    <string name="intro_battery_no_history">Discharge statistics will appear after a few hours of background measurements.</string>
+    <string name="intro_slow">RAM in use: %1$s, free storage: %2$s, CPU frequency load: %3$s.</string>
+    <string name="intro_security">High-risk apps: %1$d, device security issues: %2$d.</string>
+    <string name="intro_security_none">Privacy analysis is not ready yet.</string>
+    <string name="intro_plan">Here is a step-by-step plan, ordered by importance and based on your current data:</string>
+    <string name="insight_how_to_fix">How to fix</string>
+    <string name="insight_show_steps">Steps</string>
+    <string name="insight_hide_steps">Hide</string>
+    <string name="ia_run_scan">Scan now</string>
+    <string name="ia_open_cleaner">Review files</string>
+    <string name="ia_open_storage">Open storage</string>
+    <string name="ia_open_performance">Open monitor</string>
+    <string name="ia_open_battery">Open battery</string>
+    <string name="ia_open_unused">Show unused apps</string>
+    <string name="ia_open_privacy">Open Privacy Center</string>
+    <string name="ia_grant_usage">Allow usage access</string>
+    <string name="ia_grant_storage">Allow file access</string>
+    <string name="ia_battery_saver">Battery Saver</string>
+    <string name="ia_battery_usage">Battery usage</string>
+    <string name="ia_security">Security settings</string>
+    <string name="ia_developer">Developer options</string>
+    <string name="ia_game">Game Mode</string>
+    <string name="ins_storage_critical_t">Storage is almost full</string>
+    <string name="ins_storage_critical_b">Only %1$s free (%2$d%%). Below ~10%% Android slows down, apps fail to update and the camera may stop saving photos.</string>
+    <string name="ins_storage_low_t">Storage is running low</string>
+    <string name="ins_storage_low_b">%1$s free (%2$d%%). Keep at least 15–20%% free for smooth updates and performance.</string>
+    <string name="ins_junk_t">Unneeded data found</string>
+    <string name="ins_junk_b">The last scan found %1$s of duplicates, old downloads, installers and temporary files.</string>
+    <string name="ins_duplicates_t">Duplicate files</string>
+    <string name="ins_duplicates_b">%1$s is taken by extra copies in %2$d groups.</string>
+    <string name="ins_large_t">Large files</string>
+    <string name="ins_large_b">%1$d large files take %2$s. Videos and archives you no longer need are the fastest way to free space.</string>
+    <string name="ins_downloads_t">Old downloads</string>
+    <string name="ins_downloads_b">%1$d files in Download have not been touched for a long time (%2$s).</string>
+    <string name="ins_apk_t">Leftover installers</string>
+    <string name="ins_apk_b">%1$d APK files (%2$s). They are not needed after installation.</string>
+    <string name="ins_no_scan_t">Time for a scan</string>
+    <string name="ins_no_scan_b">The last scan was %1$d days ago.</string>
+    <string name="ins_no_scan_never_b">You have not scanned the storage yet.</string>
+    <string name="ins_ram_t">Memory pressure</string>
+    <string name="ins_ram_b">Only %1$d%% of RAM (%2$s) is available, so Android closes background apps and they reload when you return.</string>
+    <string name="ins_hot_t">Device is hot</string>
+    <string name="ins_hot_b">Battery temperature is %1$s. Heat speeds up battery wear and makes Android lower CPU speed (throttling).</string>
+    <string name="ins_warm_t">Device is warm</string>
+    <string name="ins_warm_b">Battery temperature is %1$s. It is fine for a short time, but sustained heat wears the battery.</string>
+    <string name="ins_battery_health_t">Battery health problem</string>
+    <string name="ins_battery_health_b">The battery reports: %1$s. This is a hardware state that software cannot fix.</string>
+    <string name="ins_battery_low_t">Low battery</string>
+    <string name="ins_battery_low_b">%1$d%% left and Battery Saver is off.</string>
+    <string name="ins_drain_t">Fast battery drain</string>
+    <string name="ins_drain_b">On average the battery loses %1$s%% per hour while not charging. Typical light use is 3–6%%/h.</string>
+    <string name="ins_hot_charging_t">Hot while charging</string>
+    <string name="ins_hot_charging_b">The battery reached %1$s while charging during the last week.</string>
+    <string name="ins_often_full_t" formatted="false">Often charged to 100%</string>
+    <string name="ins_often_full_b">%1$d of %2$d charging sessions ended at 100%%. Keeping the battery full for long periods speeds up wear.</string>
+    <string name="ins_deep_discharge_t">Deep discharges</string>
+    <string name="ins_deep_discharge_b">The battery dropped below 15%% %1$d times this week.</string>
+    <string name="ins_wear_t">Battery wear</string>
+    <string name="ins_wear_b">Estimated wear is %1$d%%: about %2$d mAh of the original %3$d mAh.</string>
+    <string name="ins_unused_t">Unused apps</string>
+    <string name="ins_unused_b">%1$d apps have not been opened for over 30 days. Together they take %2$s.</string>
+    <string name="ins_privacy_risk_t">High-risk app access</string>
+    <string name="ins_privacy_risk_b">%1$d apps have a combination of sensitive permissions (camera, microphone, location, SMS…).</string>
+    <string name="ins_a11y_t">Accessibility services are enabled</string>
+    <string name="ins_a11y_b">%1$d third-party apps can read the screen and act for you. Keep this only for apps you trust.</string>
+    <string name="ins_unused_sensitive_t">Unused apps keep sensitive access</string>
+    <string name="ins_unused_sensitive_b">%1$d apps you have not opened for a month still have camera, microphone, location, contacts or SMS access.</string>
+    <string name="ins_no_lock_t">No screen lock</string>
+    <string name="ins_no_lock_b">Anyone who picks up the phone can read your data. A screen lock also enables storage encryption.</string>
+    <string name="ins_patch_t">Security update is old</string>
+    <string name="ins_patch_b">The latest installed security patch is %1$d days old.</string>
+    <string name="ins_usb_t">USB debugging is on</string>
+    <string name="ins_usb_b">A computer you connect to could install apps or read data. Turn it off when you are not developing.</string>
+    <string name="ins_grant_usage_t">Unlock app analysis</string>
+    <string name="ins_grant_usage_b">Usage Access lets OPTIMA measure app and cache sizes and find unused apps. It is optional.</string>
+    <string name="ins_grant_storage_t">Allow file access</string>
+    <string name="ins_grant_storage_b">Without storage access OPTIMA cannot look for large files, duplicates or junk.</string>
+    <string name="ins_all_good_t">Everything looks good</string>
+    <string name="ins_all_good_b">No significant problems found. Health index: %1$d/100.</string>
+    <string name="history_title">History &amp; Reports</string>
+    <string name="history_tab_report">Week</string>
+    <string name="history_tab_charts">Charts</string>
+    <string name="history_tab_log">Log</string>
+    <string name="history_building">Building the report…</string>
+    <string name="history_scans">Scans</string>
+    <string name="history_cleanups">Cleanups</string>
+    <string name="history_no_scans">No scans yet</string>
+    <string name="history_no_cleanups">No cleanups yet</string>
+    <string name="history_scan_detail">Found %1$s · files: %2$d · health: %3$s</string>
+    <string name="history_cleanup_detail">%1$s · items: %2$d · %3$s</string>
+    <string name="history_free_storage">Free storage</string>
+    <string name="history_no_data_title">Not enough data yet</string>
+    <string name="range_24h">24 h</string>
+    <string name="range_7d">7 days</string>
+    <string name="range_30d">30 days</string>
+    <string name="method_deleted">Deleted</string>
+    <string name="method_trashed">Moved to trash</string>
+    <string name="method_system">Deleted via Android</string>
+    <string name="method_app_cache">OPTIMA cache</string>
+    <string name="method_system_cache">System cache cleanup</string>
+    <string name="report_title">Weekly report</string>
+    <string name="report_period">%1$s — %2$s</string>
+    <string name="report_freed">freed this week</string>
+    <string name="report_scans">Scans</string>
+    <string name="report_cleanups">Cleanups</string>
+    <string name="report_storage_change">Free storage change</string>
+    <string name="report_health">Device health</string>
+    <string name="report_avg_temp">Average temperature</string>
+    <string name="report_max_temp">Max temperature</string>
+    <string name="report_temp_vs_prev">vs previous week</string>
+    <string name="report_avg_ram">Average RAM in use</string>
+    <string name="report_avg_drain">Average discharge</string>
+    <string name="report_charges">Charging sessions</string>
+    <string name="report_games">Game sessions</string>
+    <string name="report_games_value">%1$d · %2$s</string>
+    <string name="report_samples">Measurements</string>
+    <string name="report_no_samples">No background measurements this week. Check that background monitoring is on in Settings.</string>
+    <string name="report_share_text">OPTIMA weekly report\nFreed: %1$s\nScans: %2$d, cleanups: %3$d\nAverage temperature: %4$s, max: %5$s\nCharging sessions: %6$d\nMeasurements: %7$d</string>
+    <string name="profile_title">Profile</string>
+    <string name="profile_subtitle">Device, tools &amp; settings</string>
+    <string name="profile_android">Android %1$s · API %2$d</string>
+    <string name="profile_tools">Tools</string>
+    <string name="profile_app">App</string>
+    <string name="profile_history_desc">Scans, cleanups, temperature, weekly report</string>
+    <string name="profile_game_desc">Prepare the phone and monitor heat</string>
+    <string name="profile_assistant_desc">Explanations and an optimization plan</string>
+    <string name="profile_privacy_desc">Permissions and device security</string>
+    <string name="profile_battery_desc">Charge, health and statistics</string>
+    <string name="profile_version">Version %1$s</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_language">Language</string>
+    <string name="lang_system">System</string>
+    <string name="lang_ru">Русский</string>
+    <string name="lang_en">English</string>
+    <string name="settings_monitoring">Monitoring &amp; notifications</string>
+    <string name="settings_background">Background monitoring</string>
+    <string name="settings_background_desc">Records battery, temperature, RAM and storage every ~15 min for history and statistics</string>
+    <string name="settings_overheat">Overheating alerts</string>
+    <string name="settings_overheat_desc">Notify when the battery is above %1$d°C</string>
+    <string name="settings_weekly">Weekly report</string>
+    <string name="settings_weekly_desc">A summary every Sunday evening</string>
+    <string name="settings_allow_notifications">Allow notifications</string>
+    <string name="settings_cleaning">Cleaning</string>
+    <string name="settings_large_threshold">Large file size</string>
+    <string name="settings_old_downloads">Downloads are \"old\" after</string>
+    <string name="settings_trash">Move to trash instead of deleting</string>
+    <string name="settings_trash_desc">Recoverable for 30 days (Android 11+). Space is freed after the trash is emptied.</string>
+    <string name="settings_trash_unavailable">The system trash is available on Android 11 and newer.</string>
+    <string name="settings_not_set">Not set</string>
+    <string name="settings_data">Data</string>
+    <string name="settings_data_desc">All history is stored only on this device.</string>
+    <string name="settings_clear_history">Clear history</string>
+    <string name="settings_clear_history_confirm">Delete all scans, cleanups, measurements and game sessions? Favorite games and settings are kept.</string>
+    <string name="permissions_title">Permissions</string>
+    <string name="permissions_intro">OPTIMA asks only for what a feature needs, and every feature works in a limited mode without it. Here is what each permission is for.</string>
+    <string name="perm_granted">Allowed</string>
+    <string name="perm_not_granted">Not allowed</string>
+    <string name="perm_item_media">Photos, videos, audio</string>
+    <string name="perm_item_media_desc">Storage analysis, large files and duplicates among your media.</string>
+    <string name="perm_item_all_files">All files access</string>
+    <string name="perm_item_all_files_desc">Optional deep scan: documents, downloads, temporary files, logs, empty folders and the system cache-cleanup dialog.</string>
+    <string name="perm_item_usage">Usage access</string>
+    <string name="perm_item_usage_desc">Real app/data/cache sizes, last-used dates, unused apps and recently active apps.</string>
+    <string name="perm_item_notifications">Notifications</string>
+    <string name="perm_item_notifications_desc">Weekly report, overheating alerts and the Game Mode monitor.</string>
+    <string name="perm_item_dnd">Do Not Disturb access</string>
+    <string name="perm_item_dnd_desc">Game Mode silences notifications during a session and restores the previous mode.</string>
+    <string name="perm_item_write_settings">Modify system settings</string>
+    <string name="perm_item_write_settings_desc">Game Mode can set maximum brightness for a session and restore it afterwards.</string>
+    <string name="perm_item_packages">See installed apps</string>
+    <string name="perm_item_packages_desc">Granted at install. Needed for the App Manager and the Privacy Center.</string>
+    <string name="perm_item_uninstall">Request app uninstall</string>
+    <string name="perm_item_uninstall_desc">Granted at install. Opens the system uninstall dialog — Android always asks you to confirm.</string>
+    <string name="about_title">About &amp; limitations</string>
+    <string name="about_text">OPTIMA analyzes your phone with real Android APIs, cleans storage safely and explains what actually affects speed, heat and battery life.</string>
+    <string name="about_principles">Principles</string>
+    <string name="about_limits">What Android does not allow (and what OPTIMA does instead)</string>
+    <string name="about_privacy">Privacy</string>
+    <string name="about_privacy_text">OPTIMA has no internet permission. All measurements, history and analysis stay on this device. Nothing is collected or sent.</string>
+    <string-array name="about_principles">
+        <item>Every number comes from a real Android API — no simulated \"boosting\", \"cooling\" or fake percentages.</item>
+        <item>Nothing is deleted without confirmation; with media access Android shows its own dialog too.</item>
+        <item>Only the permissions a feature needs, each explained; every feature works in a limited mode without it.</item>
+        <item>Honest messages when a device does not expose a value.</item>
+    </string-array>
+    <string-array name="about_limits">
+        <item>RAM boosters: apps cannot free other apps\' memory on modern Android. OPTIMA shows memory pressure and recently active apps to stop in Settings.</item>
+        <item>CPU usage %: /proc/stat is closed to apps since Android 8. OPTIMA shows real per-core frequencies and Android\'s thermal headroom.</item>
+        <item>Other apps\' cache: cannot be deleted by third-party apps. OPTIMA measures it and opens the system cleanup dialog (Android 11+, All files access).</item>
+        <item>CPU frequency / cooling / battery capacity cannot be changed by software. Game Mode prepares the phone and monitors heat instead.</item>
+        <item>Battery current, cycle count and CPU sensors depend on the manufacturer; unavailable values are labelled as such.</item>
+        <item>Background measurements run every ~15 minutes at best; Android may delay them in Doze.</item>
+    </string-array>
+    <string-array name="ins_storage_steps">
+        <item>Run a full scan and remove duplicates, old downloads and installers.</item>
+        <item>Review large videos — move them to a computer or cloud first if you need them.</item>
+        <item>Clear the cache of the biggest apps in their settings.</item>
+        <item>Uninstall apps you do not use.</item>
+    </string-array>
+    <string-array name="ins_junk_steps">
+        <item>Open the scan results.</item>
+        <item>Check each section and keep what you need.</item>
+        <item>Tap Delete — confirm the dialog.</item>
+    </string-array>
+    <string-array name="ins_duplicates_steps">
+        <item>Open the Duplicates section.</item>
+        <item>Selecting the section keeps the oldest copy in each group.</item>
+        <item>Delete the extra copies.</item>
+    </string-array>
+    <string-array name="ins_large_steps">
+        <item>Open Large files.</item>
+        <item>Back up what you want to keep.</item>
+        <item>Delete the rest.</item>
+    </string-array>
+    <string-array name="ins_downloads_steps">
+        <item>Open Old downloads.</item>
+        <item>Keep documents you still need.</item>
+        <item>Delete the rest.</item>
+    </string-array>
+    <string-array name="ins_apk_steps">
+        <item>Open APK installers.</item>
+        <item>Delete installers of apps that are already installed.</item>
+    </string-array>
+    <string-array name="ins_no_scan_steps">
+        <item>Run a full scan — it takes about a minute.</item>
+        <item>Review the results before deleting anything.</item>
+    </string-array>
+    <string-array name="ins_ram_steps">
+        <item>Close apps you are not using from the recent apps screen.</item>
+        <item>Find apps that run constantly in the background and restrict them in their settings.</item>
+        <item>Uninstall heavy apps you rarely use — fewer background services means more free RAM.</item>
+        <item>Restart the phone if it has been on for weeks.</item>
+    </string-array>
+    <string-array name="ins_hot_steps">
+        <item>Stop gaming, navigation or video recording for a few minutes.</item>
+        <item>Unplug the charger and remove the case.</item>
+        <item>Keep the phone out of direct sunlight.</item>
+        <item>Lower screen brightness.</item>
+    </string-array>
+    <string-array name="ins_warm_steps">
+        <item>Avoid heavy games while charging.</item>
+        <item>Remove a thick case during long sessions.</item>
+    </string-array>
+    <string-array name="ins_battery_health_steps">
+        <item>Stop using fast charging until the battery is checked.</item>
+        <item>Contact an authorized service center — a faulty battery can be unsafe.</item>
+    </string-array>
+    <string-array name="ins_battery_low_steps">
+        <item>Turn on Battery Saver.</item>
+        <item>Lower brightness and close heavy apps.</item>
+        <item>Connect the charger when possible.</item>
+    </string-array>
+    <string-array name="ins_drain_steps">
+        <item>Open Battery usage and find the apps that use the most energy.</item>
+        <item>Restrict background activity for those apps.</item>
+        <item>Lower screen brightness and the screen timeout.</item>
+        <item>Turn off location for apps that do not need it.</item>
+    </string-array>
+    <string-array name="ins_hot_charging_steps">
+        <item>Do not play or record video while charging.</item>
+        <item>Charge without a case on a hard surface.</item>
+        <item>Use the original charger and cable.</item>
+    </string-array>
+    <string-array name="ins_often_full_steps">
+        <item>Turn on Adaptive or Protect charging if your phone has it (Settings → Battery).</item>
+        <item>When possible, unplug at 80–90%.</item>
+    </string-array>
+    <string-array name="ins_deep_discharge_steps">
+        <item>Charge before the level falls below 20%.</item>
+        <item>Turn on Battery Saver automatically at 20% in system settings.</item>
+    </string-array>
+    <string-array name="ins_wear_steps">
+        <item>Avoid heat and keeping the battery at 100% for long.</item>
+        <item>If battery life no longer suits you, consider a battery replacement at a service center.</item>
+    </string-array>
+    <string-array name="ins_unused_steps">
+        <item>Open the list of unused apps.</item>
+        <item>Uninstall what you do not need — this frees storage and background resources.</item>
+    </string-array>
+    <string-array name="ins_privacy_risk_steps">
+        <item>Open the Privacy Center and sort out the high-risk apps.</item>
+        <item>Revoke permissions an app does not need for its features.</item>
+        <item>Prefer \"Only while using the app\" for location, camera and microphone.</item>
+    </string-array>
+    <string-array name="ins_a11y_steps">
+        <item>Open Accessibility settings.</item>
+        <item>Turn off services of apps you do not fully trust.</item>
+    </string-array>
+    <string-array name="ins_unused_sensitive_steps">
+        <item>Open the Privacy Center.</item>
+        <item>Revoke camera, microphone and location from apps you no longer use, or uninstall them.</item>
+    </string-array>
+    <string-array name="ins_no_lock_steps">
+        <item>Open Security settings.</item>
+        <item>Set a PIN, pattern or password (fingerprint/face can be added after).</item>
+    </string-array>
+    <string-array name="ins_patch_steps">
+        <item>Open Settings → System → System update and install available updates.</item>
+        <item>If no updates arrive anymore, the device no longer gets security fixes — be careful with unknown apps and links.</item>
+    </string-array>
+    <string-array name="ins_usb_steps">
+        <item>Open Developer options.</item>
+        <item>Turn off USB debugging.</item>
+    </string-array>
+    <string-array name="ins_grant_usage_steps">
+        <item>Tap the button to open Usage Access.</item>
+        <item>Find OPTIMA and turn the switch on.</item>
+        <item>Return to the app.</item>
+    </string-array>
+    <string-array name="ins_grant_storage_steps">
+        <item>Open Permissions.</item>
+        <item>Allow access to photos and media (and optionally all files).</item>
+    </string-array>
+    <string-array name="ins_all_good_steps">
+        <item>Run a scan about once a week.</item>
+        <item>Keep background monitoring on to see trends.</item>
+    </string-array>
+</resources>

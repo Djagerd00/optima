@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="optima_background">#FF090D16</color>
+    <color name="optima_card">#FF121A27</color>
+    <color name="optima_accent">#FF35C8FF</color>
+    <color name="optima_accent2">#FF36E0BD</color>
+    <color name="ic_launcher_background">#FF090D16</color>
+</resources>

@@ -1,0 +1,50 @@
+name: Build OPTIMA APK
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Unit tests (domain layer)
+        run: ./gradlew --no-daemon testDebugUnitTest
+
+      - name: Build debug and release APK
+        run: ./gradlew --no-daemon assembleDebug assembleRelease
+
+      - name: Lint report
+        run: ./gradlew --no-daemon lintDebug
+        continue-on-error: true
+
+      - name: Upload APKs
+        uses: actions/upload-artifact@v4
+        with:
+          name: optima-apk
+          path: app/build/outputs/apk/**/*.apk
+
+      - name: Upload reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: optima-reports
+          path: |
+            app/build/reports/
+            app/build/test-results/

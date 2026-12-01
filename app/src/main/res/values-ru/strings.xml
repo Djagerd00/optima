@@ -1,0 +1,748 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OPTIMA</string>
+    <string name="app_name_caps">OPTIMA</string>
+    <string name="app_name_full">OPTIMA — умный оптимизатор</string>
+    <string name="nav_home">Главная</string>
+    <string name="nav_clean">Очистка</string>
+    <string name="nav_performance">Производит.</string>
+    <string name="nav_apps">Приложения</string>
+    <string name="nav_profile">Профиль</string>
+    <string name="action_add">Добавить</string>
+    <string name="action_all">Все</string>
+    <string name="action_back">Назад</string>
+    <string name="action_cancel">Отмена</string>
+    <string name="action_clear">Сбросить</string>
+    <string name="action_delete">Удалить</string>
+    <string name="action_grant">Разрешить</string>
+    <string name="action_manage">Настроить</string>
+    <string name="action_move_to_trash">В корзину</string>
+    <string name="action_open">Открыть</string>
+    <string name="action_remove">Убрать</string>
+    <string name="action_save">Сохранить</string>
+    <string name="action_select_all">Выбрать все</string>
+    <string name="action_send">Отправить</string>
+    <string name="action_settings">Настройки</string>
+    <string name="action_share">Поделиться</string>
+    <string name="action_stop">Остановить</string>
+    <string name="action_uninstall">Удалить</string>
+    <string name="value_available">доступно %1$s</string>
+    <string name="value_free">свободно %1$s</string>
+    <string name="value_free_of_total">Свободно %1$s из %2$s</string>
+    <string name="value_of_total">%1$s из %2$s</string>
+    <string name="value_ma">%1$d мА</string>
+    <string name="value_mah">%1$d мА·ч</string>
+    <string name="value_pct_per_hour">%1$s%%/ч</string>
+    <string name="value_volts">%1$s В</string>
+    <string name="days_value">%1$d дн.</string>
+    <string name="duration_h_m">%1$d ч %2$d мин</string>
+    <string name="duration_m">%1$d мин</string>
+    <string name="duration_s">%1$d с</string>
+    <string name="count_and_size">Объектов: %1$d · %2$s</string>
+    <string name="count_only">Объектов: %1$d</string>
+    <string name="files_count">Файлов: %1$d</string>
+    <string name="selected_count">Выбрано: %1$d</string>
+    <string name="more_items">…и ещё %1$d (входят в «выбрать все»)</string>
+    <string name="not_supported">Не поддерживается</string>
+    <string name="loading_metrics">Считываем показатели…</string>
+    <string name="loading_files">Индексируем файлы…</string>
+    <string name="chart_collecting">Собираем данные…</string>
+    <string name="chart_need_history">История появится после нескольких фоновых замеров (каждые ~15 мин).</string>
+    <string name="live_2min">В реальном времени, 2 минуты</string>
+    <string name="history_24h">За 24 часа</string>
+    <string name="deleting">Удаляем…</string>
+    <string name="channel_monitor">Игровой мониторинг</string>
+    <string name="channel_monitor_desc">Температура и память во время игровой сессии</string>
+    <string name="channel_alerts">Перегрев</string>
+    <string name="channel_alerts_desc">Предупреждает, если устройство сильно нагрелось</string>
+    <string name="channel_reports">Еженедельные отчёты</string>
+    <string name="channel_reports_desc">Краткие итоги недели</string>
+    <string name="notif_game_title">Игровой режим включён</string>
+    <string name="notif_game_starting">Запускаем мониторинг…</string>
+    <string name="notif_game_text">%1$.1f°C · свободно RAM %2$d%% · батарея %3$d%%</string>
+    <string name="notif_game_stop">Завершить</string>
+    <string name="notif_overheat_title">Устройство перегревается</string>
+    <string name="notif_overheat_text">Температура батареи %1$.1f°C. Дайте телефону остыть и снимите чехол.</string>
+    <string name="notif_weekly_title">Еженедельный отчёт OPTIMA</string>
+    <string name="notif_weekly_text">Освобождено: %1$s · сканирований: %2$d · макс. температура: %3$.1f°C</string>
+    <string name="notif_weekly_text_no_temp">Освобождено: %1$s · сканирований: %2$d</string>
+    <string name="dashboard_full_scan">Полное сканирование</string>
+    <string name="dashboard_last_scan">Последнее сканирование: %1$s · найдено %2$s</string>
+    <string name="dashboard_never_scanned">Сканирований ещё не было — начните с полного сканирования</string>
+    <string name="dashboard_tools">Инструменты</string>
+    <string name="dashboard_recommendations">Рекомендации</string>
+    <string name="dashboard_analyzing">Анализируем устройство…</string>
+    <string name="dashboard_health_index">Индекс здоровья</string>
+    <string name="dashboard_health_formula" formatted="false">Как считается: память 30% (максимум при 25% свободного места), RAM 20% (максимум при 35% доступной RAM), аккумулятор 25% (состояние по данным батареи), температура 25% (температура батареи и тепловой статус Android). Нажмите, чтобы скрыть.</string>
+    <string name="grade_excellent">Отлично</string>
+    <string name="grade_good">Хорошо</string>
+    <string name="grade_fair">Удовлетворительно</string>
+    <string name="grade_poor">Требует внимания</string>
+    <string name="factor_storage">Память</string>
+    <string name="factor_memory">RAM</string>
+    <string name="factor_battery">Аккумулятор</string>
+    <string name="factor_thermal">Температура</string>
+    <string name="metric_storage">Хранилище</string>
+    <string name="metric_ram">Оперативная память</string>
+    <string name="metric_battery">Аккумулятор</string>
+    <string name="metric_temperature">Температура</string>
+    <string name="tool_privacy">Приватность</string>
+    <string name="tool_game">Игры</string>
+    <string name="tool_assistant">Ассистент</string>
+    <string name="tool_history">История</string>
+    <string name="thermal_none">Норма</string>
+    <string name="thermal_light">Тёплый</string>
+    <string name="thermal_moderate">Горячий</string>
+    <string name="thermal_severe">Троттлинг</string>
+    <string name="thermal_critical">Критично</string>
+    <string name="thermal_unsupported">Статус н/д</string>
+    <string name="cleaner_title">Очистка</string>
+    <string name="cleaner_subtitle">Сканер и хранилище</string>
+    <string name="tab_scanner">Сканер</string>
+    <string name="tab_storage">Хранилище</string>
+    <string name="storage_used">занято</string>
+    <string name="scanner_intro">Найдёт крупные файлы, дубликаты, старые загрузки, ненужные установщики APK, временные файлы и кэш. Ничего не удаляется без вашего подтверждения.</string>
+    <string name="scanner_start">Начать сканирование</string>
+    <string name="scanner_files_indexed">файлов: %1$d</string>
+    <string name="stage_indexing">Индексируем файлы…</string>
+    <string name="stage_analyzing">Анализируем…</string>
+    <string name="stage_duplicates">Сравниваем файлы на дубликаты…</string>
+    <string name="stage_cache">Измеряем кэш…</string>
+    <string name="stage_done">Готово</string>
+    <string name="scanner_reclaimable">Можно освободить</string>
+    <string name="scanner_files_checked">Проверено файлов</string>
+    <string name="scanner_duration">Время сканирования</string>
+    <string name="scanner_scanned_at">Дата</string>
+    <string name="scanner_media_only_note">Ограниченный режим: проверены только фото, видео и аудио.</string>
+    <string name="scanner_rescan">Сканировать снова</string>
+    <string name="scanner_nothing_found">Не найдено: %1$s.</string>
+    <string name="scanner_temp_need_full">Временные файлы, логи и пустые папки видны только с «Доступом ко всем файлам».</string>
+    <string name="junk_large">Крупные файлы</string>
+    <string name="junk_large_desc">Ваш собственный контент (видео, архивы…). Проверьте перед удалением — сам по себе это не мусор.</string>
+    <string name="junk_duplicates">Дубликаты</string>
+    <string name="junk_duplicates_desc">Одинаковые файлы. При выборе раздела сохраняется самая старая копия (вероятно, оригинал). «Подтверждён» — полное совпадение содержимого; «вероятный» — совпадение размера и части содержимого.</string>
+    <string name="junk_old_downloads">Старые загрузки</string>
+    <string name="junk_old_downloads_desc">Файлы в папке Download, которые давно не менялись (срок настраивается).</string>
+    <string name="junk_apks">Установщики APK</string>
+    <string name="junk_apks_desc">Установочные пакеты. После установки приложения обычно не нужны.</string>
+    <string name="junk_temp">Временные файлы</string>
+    <string name="junk_temp_desc">Недокачанные загрузки (.part, .crdownload), файлы .tmp и остатки редакторов.</string>
+    <string name="junk_thumbnails">Кэш миниатюр</string>
+    <string name="junk_thumbnails_desc">Миниатюры галереи в папках .thumbnails. Галерея создаст их заново при необходимости.</string>
+    <string name="junk_logs">Файлы журналов</string>
+    <string name="junk_logs_desc">Диагностические файлы .log, оставленные приложениями.</string>
+    <string name="junk_empty_folders">Пустые папки</string>
+    <string name="junk_empty_folders_desc">Папки без содержимого. Стандартные папки Android не предлагаются.</string>
+    <string name="dup_group_confirmed">Подтверждён: %1$d копии по %2$s</string>
+    <string name="dup_group_probable">Вероятный: %1$d копии по %2$s</string>
+    <string name="dup_original">Оригинал — останется</string>
+    <string name="cache_title">Кэш</string>
+    <string name="cache_own">Кэш OPTIMA</string>
+    <string name="cache_clear_own">Очистить кэш OPTIMA</string>
+    <string name="cache_other">Кэш других приложений</string>
+    <string name="cache_other_note">Android не позволяет сторонним приложениям удалять кэш других приложений. Его можно очистить системным инструментом или в настройках конкретного приложения.</string>
+    <string name="cache_grant_usage">Разрешить доступ к статистике</string>
+    <string name="cache_system_clear">Очистить весь кэш (системный диалог)</string>
+    <string name="cache_open_storage">Открыть системное хранилище</string>
+    <string name="confirm_delete_title">Удалить выбранное?</string>
+    <string name="confirm_delete_direct">Будет безвозвратно удалено объектов: %1$d (%2$s). Отменить будет нельзя.</string>
+    <string name="confirm_delete_trash">Объектов: %1$d (%2$s) будет перемещено в системную корзину. Их можно восстановить в течение 30 дней; место освободится после очистки корзины.</string>
+    <string name="confirm_delete_system">Объектов: %1$d (%2$s). Далее Android покажет собственный диалог подтверждения.</string>
+    <string name="msg_deleted">Удалено: %1$d · освобождено %2$s</string>
+    <string name="msg_deleted_partial">Удалено: %1$d (%2$s). Не удалось удалить: %3$d</string>
+    <string name="msg_trashed">Перемещено в корзину: %1$d (%2$s)</string>
+    <string name="msg_folders_removed">Удалено пустых папок: %1$d</string>
+    <string name="msg_delete_nothing">Ничего не удалено</string>
+    <string name="msg_delete_cancelled">Отменено — ничего не изменено</string>
+    <string name="msg_delete_not_allowed">Эти файлы нельзя удалить при текущем доступе к хранилищу</string>
+    <string name="msg_delete_failed">Не удалось удалить</string>
+    <string name="msg_scan_failed">Сканирование не удалось. Попробуйте ещё раз.</string>
+    <string name="msg_own_cache_cleared">Кэш OPTIMA очищен: %1$s</string>
+    <string name="msg_system_cache_cleared">Свободное место увеличилось на %1$s</string>
+    <string name="storage_access_title">Нужен доступ к файлам</string>
+    <string name="storage_access_text">Доступ к медиа позволит анализировать фото, видео и аудио. Дополнительный «Доступ ко всем файлам» добавит документы, загрузки, временные файлы и пустые папки. Анализ выполняется только на устройстве.</string>
+    <string name="storage_access_text_legacy">OPTIMA нужно разрешение на доступ к памяти, чтобы находить крупные файлы, дубликаты и мусор. Анализ выполняется только на устройстве.</string>
+    <string name="storage_grant_media">Разрешить медиа</string>
+    <string name="storage_grant">Разрешить доступ</string>
+    <string name="storage_grant_full">Доступ ко всем файлам</string>
+    <string name="storage_limited_title">Ограниченный режим</string>
+    <string name="storage_limited_text">Видны только фото, видео и аудио. Разрешите «Доступ ко всем файлам», чтобы анализировать документы, загрузки, временные файлы и пустые папки.</string>
+    <string name="storage_analyze">Проанализировать</string>
+    <string name="storage_analyzing">Индексируем файлы: %1$d</string>
+    <string name="storage_categories">Категории</string>
+    <string name="storage_folders">Папки</string>
+    <string name="storage_no_folders">Папки не найдены</string>
+    <string name="storage_indexed_at">Проиндексировано %1$s · файлов: %2$d</string>
+    <string name="storage_truncated">Индекс ограничен 250 000 файлов</string>
+    <string name="storage_reanalyze">Обновить анализ</string>
+    <string name="storage_used_of">Занято %1$s из %2$s</string>
+    <string name="storage_system_apps">Система, приложения и прочее (оценка)</string>
+    <string name="cat_images">Фото</string>
+    <string name="cat_videos">Видео</string>
+    <string name="cat_audio">Аудио</string>
+    <string name="cat_documents">Документы</string>
+    <string name="cat_archives">Архивы</string>
+    <string name="cat_apks">APK-файлы</string>
+    <string name="cat_other">Другое</string>
+    <string name="cat_downloads">Загрузки</string>
+    <string name="files_title">Файлы</string>
+    <string name="files_empty_title">Файлов нет</string>
+    <string name="files_empty_text">В этой категории или папке ничего нет.</string>
+    <string name="sort_largest">Крупнее</string>
+    <string name="sort_smallest">Меньше</string>
+    <string name="sort_newest">Новее</string>
+    <string name="sort_oldest">Старее</string>
+    <string name="sort_by_name">По имени</string>
+    <string name="sort_by_size">По размеру</string>
+    <string name="sort_install_date">По дате установки</string>
+    <string name="sort_last_used">По использованию</string>
+    <string name="performance_title">Производительность</string>
+    <string name="performance_subtitle">RAM, процессор, температура, батарея</string>
+    <string name="tab_system">Система</string>
+    <string name="tab_battery">Аккумулятор</string>
+    <string name="ram_title">Оперативная память</string>
+    <string name="ram_used">Занято</string>
+    <string name="ram_available">Доступно</string>
+    <string name="ram_total">Всего RAM</string>
+    <string name="ram_threshold">Порог нехватки памяти</string>
+    <string name="ram_swap">Swap / ZRAM занято</string>
+    <string name="ram_low_memory">Android сообщает о нехватке памяти: фоновые приложения закрываются.</string>
+    <string name="cpu_title">Процессор</string>
+    <string name="cpu_soc">Чипсет</string>
+    <string name="cpu_cores">Ядер</string>
+    <string name="cpu_clusters">Кластеры</string>
+    <string name="cpu_abi">Архитектура</string>
+    <string name="cpu_governor">Регулятор частоты</string>
+    <string name="cpu_freq_load">Частотная нагрузка</string>
+    <string name="cpu_bars_hint">Столбцы: текущая частота каждого ядра относительно максимальной (подписи в МГц).</string>
+    <string name="cpu_freq_unavailable_title">Частоты ядер недоступны</string>
+    <string name="cpu_freq_unavailable_text">Это устройство ограничивает доступ к частотам процессора. Статическая информация о процессоре показана выше.</string>
+    <string name="cpu_load_note">Начиная с Android 8 приложения не могут читать общую загрузку CPU (/proc/stat). OPTIMA показывает реальные частоты ядер — надёжный признак того, насколько интенсивно работает процессор.</string>
+    <string name="thermal_title">Тепловой статус</string>
+    <string name="thermal_battery">Температура батареи</string>
+    <string name="thermal_headroom" formatted="false">Тепловая нагрузка (100% = троттлинг)</string>
+    <string name="thermal_headroom_hint">Собственная оценка Android: насколько устройство близко к снижению частот из-за нагрева.</string>
+    <string name="thermal_sensors">Датчики процессора</string>
+    <string name="thermal_sensors_unavailable">Датчики температуры процессора на этом устройстве недоступны; используется температура батареи.</string>
+    <string name="booster_title">Почему нет кнопки «Ускорить»</string>
+    <string name="booster_text">Android сам управляет памятью: свободная RAM — неиспользуемая RAM, а принудительное закрытие приложений заставляет их перезапускаться и тратить больше энергии. OPTIMA не имитирует «ускорение». Если приложение ведёт себя плохо, остановите его в системных настройках.</string>
+    <string name="booster_recent">Недавно активные приложения</string>
+    <string name="booster_no_recent">Нет активности приложений за последние 3 часа.</string>
+    <string name="booster_last_used">Активно в %1$s</string>
+    <string name="battery_charging">Заряжается</string>
+    <string name="battery_discharging">От батареи</string>
+    <string name="battery_full">Полностью заряжен</string>
+    <string name="battery_not_charging">Не заряжается</string>
+    <string name="battery_unknown">Статус неизвестен</string>
+    <string name="plug_ac">Сетевое ЗУ</string>
+    <string name="plug_usb">USB</string>
+    <string name="plug_wireless">Беспроводная зарядка</string>
+    <string name="plug_dock">Док-станция</string>
+    <string name="plug_unknown">Источник питания</string>
+    <string name="battery_time_to_full">До полного заряда ~%1$s</string>
+    <string name="battery_saver_on">Энергосбережение включено</string>
+    <string name="battery_saver_off">Энергосбережение выключено</string>
+    <string name="battery_temp">Температура</string>
+    <string name="battery_voltage">Напряжение</string>
+    <string name="battery_current">Ток</string>
+    <string name="battery_current_hint">+ заряд / − разряд</string>
+    <string name="battery_health">Состояние</string>
+    <string name="battery_technology">Технология</string>
+    <string name="battery_cycles">Циклы заряда</string>
+    <string name="battery_charge_counter">Остаток заряда</string>
+    <string name="battery_estimated_capacity">Оценка полной ёмкости</string>
+    <string name="battery_capacity_unknown">Не сообщается</string>
+    <string name="battery_design_capacity">Паспортная ёмкость</string>
+    <string name="battery_capacity_health">Ёмкость от паспортной</string>
+    <string name="battery_capacity_note" formatted="false">Полная ёмкость оценивается по контроллеру заряда (остаток ÷ уровень). Точность зависит от производителя; надёжнее всего при заряде выше 15%.</string>
+    <string name="battery_set_design">Указать паспортную ёмкость</string>
+    <string name="battery_design_hint">Введите ёмкость из характеристик телефона, чтобы оценить износ батареи.</string>
+    <string name="battery_level_chart">Уровень заряда</string>
+    <string name="battery_temp_chart">Температура батареи</string>
+    <string name="battery_stats_7d">Статистика зарядки (7 дней)</string>
+    <string name="battery_stats_collecting">OPTIMA записывает показатели батареи каждые ~15 минут в фоне. Статистика появится примерно через час.</string>
+    <string name="battery_sessions">Сеансы зарядки</string>
+    <string name="battery_avg_charge_speed">Средняя скорость заряда</string>
+    <string name="battery_avg_drain">Средний разряд</string>
+    <string name="battery_full_charges" formatted="false">Заряжен до 100%</string>
+    <string name="battery_deep_discharges" formatted="false">Разряд ниже 15%</string>
+    <string name="battery_max_temp">Макс. температура</string>
+    <string name="battery_max_charging_temp">Макс. температура при зарядке</string>
+    <string name="battery_samples">Замеров</string>
+    <string name="battery_usage">Расход батареи</string>
+    <string name="battery_saver">Энергосбережение</string>
+    <string name="health_good">Хорошее</string>
+    <string name="health_overheat">Перегрев</string>
+    <string name="health_dead">Неисправна</string>
+    <string name="health_over_voltage">Перенапряжение</string>
+    <string name="health_cold">Переохлаждение</string>
+    <string name="health_failure">Сбой</string>
+    <string name="health_unknown">Неизвестно</string>
+    <string name="apps_title">Приложения</string>
+    <string name="apps_subtitle">Менеджер и приватность</string>
+    <string name="tab_apps">Установленные</string>
+    <string name="tab_privacy">Приватность</string>
+    <string name="usage_banner_title">Размеры и использование приложений</string>
+    <string name="usage_banner_text">С доступом к статистике использования OPTIMA покажет реальные размеры приложения, данных и кэша и найдёт приложения, которые вы не открывали месяц. Без него показывается только размер APK.</string>
+    <string name="apps_search">Поиск приложений</string>
+    <string name="apps_filter_user">Установленные</string>
+    <string name="apps_filter_system">Системные</string>
+    <string name="apps_filter_all">Все</string>
+    <string name="apps_filter_unused">Не используются 30+ дней</string>
+    <string name="apps_loading">Загружаем приложения…</string>
+    <string name="apps_empty">Нет приложений под фильтр</string>
+    <string name="apps_count">Приложений: %1$d · %2$s</string>
+    <string name="apps_installed">установлено %1$s</string>
+    <string name="apps_last_used">использовалось %1$s</string>
+    <string name="apps_not_used_recently">давно не использовалось</string>
+    <string name="apps_unused_badge">не используется</string>
+    <string name="apps_version">Версия %1$s (%2$d)</string>
+    <string name="apps_total_size">Общий размер</string>
+    <string name="apps_size_app">Приложение</string>
+    <string name="apps_size_data">Данные</string>
+    <string name="apps_size_cache">Кэш</string>
+    <string name="apps_size_apk">Размер APK</string>
+    <string name="apps_size_note">Разрешите доступ к статистике, чтобы видеть размер данных и кэша.</string>
+    <string name="apps_install_date">Установлено</string>
+    <string name="apps_update_date">Обновлено</string>
+    <string name="apps_last_used_label">Последнее использование</string>
+    <string name="apps_target_sdk">Целевой API Android</string>
+    <string name="apps_installer">Источник установки</string>
+    <string name="apps_installer_unknown">Неизвестно / предустановлено</string>
+    <string name="apps_type">Тип</string>
+    <string name="apps_type_system">Системное</string>
+    <string name="apps_type_user">Пользовательское</string>
+    <string name="apps_uninstall_updates">Удалить обновления</string>
+    <string name="apps_system_cannot_uninstall">Системные приложения нельзя удалить. Их можно отключить в настройках приложения, если это разрешает производитель.</string>
+    <string name="privacy_title">Центр приватности</string>
+    <string name="privacy_analyzing">Проверяем разрешения…</string>
+    <string name="privacy_checked_apps">Приложений с чувствительным доступом: %1$d</string>
+    <string name="privacy_issues">Проблем безопасности</string>
+    <string name="privacy_method_note">Основано на выданных разрешениях и подтверждённом специальном доступе. Риск — взвешенная оценка, а не обвинение: мессенджерам камера и микрофон действительно нужны.</string>
+    <string name="privacy_security_checks">Безопасность устройства</string>
+    <string name="privacy_apps_access">Доступ приложений</string>
+    <string name="privacy_filter_risky">Средний и высокий риск</string>
+    <string name="privacy_filter_special">Спецдоступ</string>
+    <string name="privacy_include_system">Показывать системные</string>
+    <string name="privacy_no_apps">В этой группе нет приложений</string>
+    <string name="privacy_open_system">Открыть настройки конфиденциальности Android</string>
+    <string name="privacy_risk_score">Оценка риска: %1$d / 100</string>
+    <string name="privacy_granted">Выданные разрешения</string>
+    <string name="privacy_active_special">Активный спецдоступ</string>
+    <string name="privacy_requested_special">Запрошенный спецдоступ</string>
+    <string name="privacy_requested_hint">Заявлено приложением; проверьте, включено ли</string>
+    <string name="privacy_manage_permissions">Управлять разрешениями</string>
+    <string name="risk_high">Высокий</string>
+    <string name="risk_medium">Средний</string>
+    <string name="risk_low">Низкий</string>
+    <string name="perm_camera">Камера</string>
+    <string name="perm_microphone">Микрофон</string>
+    <string name="perm_location">Местоположение</string>
+    <string name="perm_background_location">Местоположение в фоне</string>
+    <string name="perm_contacts">Контакты</string>
+    <string name="perm_sms">SMS</string>
+    <string name="perm_call_log">Журнал звонков</string>
+    <string name="perm_phone">Телефон</string>
+    <string name="perm_sensors">Датчики тела и активность</string>
+    <string name="perm_calendar">Календарь</string>
+    <string name="perm_nearby">Устройства поблизости</string>
+    <string name="perm_media">Фото и медиа</string>
+    <string name="special_accessibility">Служба специальных возможностей</string>
+    <string name="special_notification_listener">Чтение уведомлений</string>
+    <string name="special_device_admin">Администратор устройства</string>
+    <string name="special_overlay">Поверх других приложений</string>
+    <string name="special_all_files">Доступ ко всем файлам</string>
+    <string name="special_install">Установка неизвестных приложений</string>
+    <string name="special_write_settings">Изменение системных настроек</string>
+    <string name="special_usage">Доступ к статистике</string>
+    <string name="check_screen_lock">Блокировка экрана</string>
+    <string name="check_screen_lock_ok">Установлен PIN, графический ключ или пароль</string>
+    <string name="check_screen_lock_bad">Нет защищённой блокировки — телефон может открыть любой</string>
+    <string name="check_patch">Обновление безопасности</string>
+    <string name="check_patch_detail">%1$s · %2$d дн. назад</string>
+    <string name="check_unknown">Неизвестно</string>
+    <string name="check_developer">Параметры разработчика</string>
+    <string name="check_developer_on">Включены — отключите, если не пользуетесь</string>
+    <string name="check_usb">Отладка по USB</string>
+    <string name="check_usb_on">Включена — подключённый компьютер может управлять телефоном</string>
+    <string name="check_off">Выключено</string>
+    <string name="check_encryption">Шифрование памяти</string>
+    <string name="check_encryption_on">Активно</string>
+    <string name="check_encryption_off">Не активно</string>
+    <string name="check_os">Версия Android</string>
+    <string name="check_os_detail">Android %1$s (API %2$d)</string>
+    <string name="check_a11y">Сторонние службы спецвозможностей</string>
+    <string name="check_installers">Приложения, устанавливающие приложения</string>
+    <string name="check_apps_count">Приложений: %1$d</string>
+    <string name="game_title">Игровой режим</string>
+    <string name="game_profile">Игровой профиль</string>
+    <string name="game_dnd">«Не беспокоить» во время игры</string>
+    <string name="game_dnd_desc">Только приоритетные уведомления; восстанавливается после игры</string>
+    <string name="game_needs_access">Нужно разрешение — нажмите, чтобы выдать</string>
+    <string name="game_brightness">Максимальная яркость</string>
+    <string name="game_brightness_desc">Отключает автояркость на время игры и затем восстанавливает</string>
+    <string name="game_monitor">Уведомление мониторинга</string>
+    <string name="game_monitor_desc">Температура, RAM и батарея в реальном времени; тревога выше %1$d°C</string>
+    <string name="game_favorites">Мои игры</string>
+    <string name="game_empty_title">Игр пока нет</string>
+    <string name="game_empty_text">Добавьте игры — OPTIMA подготовит телефон и будет следить за температурой во время игры.</string>
+    <string name="game_add">Добавить игры</string>
+    <string name="game_detected">Игра (определено)</string>
+    <string name="game_custom">Добавлено вами</string>
+    <string name="game_play">Играть</string>
+    <string name="game_quick_settings">Быстрые системные настройки</string>
+    <string name="game_display">Экран</string>
+    <string name="game_dnd_settings">Не беспокоить</string>
+    <string name="game_sound">Звук</string>
+    <string name="game_sessions">Последние сессии</string>
+    <string name="game_session_detail">%1$s · %2$s · макс. %3$s · батарея −%4$d%%</string>
+    <string name="game_honest_note">Игровой режим не может повышать частоты CPU/GPU или «охлаждать» телефон — Android этого не позволяет. Он готовит устройство (уведомления, яркость), следит за нагревом и подсказывает, когда сделать перерыв.</string>
+    <string name="game_active">Идёт игровая сессия</string>
+    <string name="game_elapsed">Длительность</string>
+    <string name="game_max_temp">Макс. температура</string>
+    <string name="game_stop">Завершить сессию</string>
+    <string name="game_readiness">Готовность</string>
+    <string name="game_ready_ok">Готов к игре</string>
+    <string name="game_ready_hot">Слишком горячо — дайте телефону остыть</string>
+    <string name="game_ready_battery">Мало заряда — подключите зарядку</string>
+    <string name="game_ready_ram">Мало памяти — закройте тяжёлые приложения</string>
+    <string name="game_pick_title">Добавить игры</string>
+    <string name="game_pick_hint">Сначала показаны определённые игры. Можно добавить любое приложение.</string>
+    <string name="game_add_selected">Добавить (%1$d)</string>
+    <string name="assistant_title">AI-ассистент</string>
+    <string name="assistant_disclaimer">Локальный ассистент: объясняет реальные показатели устройства по встроенным экспертным правилам. Данные никуда не отправляются — у OPTIMA нет доступа к интернету.</string>
+    <string name="assistant_greeting">Я проверил устройство. Индекс здоровья: %1$d/100, проблем, требующих внимания: %2$d. Вот что важнее всего сейчас:</string>
+    <string name="assistant_greeting_no_data">Не удалось считать показатели устройства. Попробуйте ещё раз.</string>
+    <string name="assistant_thinking">Анализирую…</string>
+    <string name="assistant_hint">Спросите про память, нагрев, батарею…</string>
+    <string name="assistant_not_understood">Я анализирую память, нагрев, батарею, скорость и безопасность. Выберите тему ниже или спросите, например: «Почему телефон греется?»</string>
+    <string name="assistant_topic_ok">По этой теме проблем не найдено. 👍</string>
+    <string name="q_plan">С чего начать?</string>
+    <string name="q_storage">Как освободить место?</string>
+    <string name="q_heat">Почему телефон греется?</string>
+    <string name="q_battery">Почему быстро садится батарея?</string>
+    <string name="q_slow">Почему телефон тормозит?</string>
+    <string name="q_security">Безопасен ли телефон?</string>
+    <string name="intro_storage">Свободно %1$s из %2$s (%3$d%%).</string>
+    <string name="intro_storage_scan">Последнее сканирование нашло %1$s вероятно ненужных данных.</string>
+    <string name="intro_heat">Температура батареи %1$s, тепловой статус Android: %2$s.</string>
+    <string name="intro_battery">Заряд %1$d%%, температура %2$s.</string>
+    <string name="intro_battery_rate">Средний разряд за 7 дней: %1$s%%/ч.</string>
+    <string name="intro_battery_no_history">Статистика разряда появится после нескольких часов фоновых замеров.</string>
+    <string name="intro_slow">Занято RAM: %1$s, свободно в хранилище: %2$s, частотная нагрузка CPU: %3$s.</string>
+    <string name="intro_security">Приложений с высоким риском: %1$d, проблем безопасности устройства: %2$d.</string>
+    <string name="intro_security_none">Анализ приватности ещё не готов.</string>
+    <string name="intro_plan">Вот пошаговый план по приоритету, основанный на текущих данных:</string>
+    <string name="insight_how_to_fix">Как исправить</string>
+    <string name="insight_show_steps">Шаги</string>
+    <string name="insight_hide_steps">Скрыть</string>
+    <string name="ia_run_scan">Сканировать</string>
+    <string name="ia_open_cleaner">Просмотреть файлы</string>
+    <string name="ia_open_storage">Открыть хранилище</string>
+    <string name="ia_open_performance">Открыть мониторинг</string>
+    <string name="ia_open_battery">Открыть батарею</string>
+    <string name="ia_open_unused">Показать приложения</string>
+    <string name="ia_open_privacy">Открыть приватность</string>
+    <string name="ia_grant_usage">Разрешить доступ</string>
+    <string name="ia_grant_storage">Разрешить доступ</string>
+    <string name="ia_battery_saver">Энергосбережение</string>
+    <string name="ia_battery_usage">Расход батареи</string>
+    <string name="ia_security">Настройки безопасности</string>
+    <string name="ia_developer">Параметры разработчика</string>
+    <string name="ia_game">Игровой режим</string>
+    <string name="ins_storage_critical_t">Память почти заполнена</string>
+    <string name="ins_storage_critical_b">Свободно всего %1$s (%2$d%%). При заполнении выше ~90%% Android замедляется, приложения не обновляются, а камера может перестать сохранять фото.</string>
+    <string name="ins_storage_low_t">Заканчивается память</string>
+    <string name="ins_storage_low_b">Свободно %1$s (%2$d%%). Держите не менее 15–20%% свободными для обновлений и плавной работы.</string>
+    <string name="ins_junk_t">Найдены ненужные данные</string>
+    <string name="ins_junk_b">Последнее сканирование нашло %1$s дубликатов, старых загрузок, установщиков и временных файлов.</string>
+    <string name="ins_duplicates_t">Дубликаты файлов</string>
+    <string name="ins_duplicates_b">%1$s занимают лишние копии в группах: %2$d.</string>
+    <string name="ins_large_t">Крупные файлы</string>
+    <string name="ins_large_b">Крупных файлов: %1$d, занимают %2$s. Ненужные видео и архивы — самый быстрый способ освободить место.</string>
+    <string name="ins_downloads_t">Старые загрузки</string>
+    <string name="ins_downloads_b">%1$d файлов в Download давно не использовались (%2$s).</string>
+    <string name="ins_apk_t">Оставшиеся установщики</string>
+    <string name="ins_apk_b">APK-файлов: %1$d (%2$s). После установки они не нужны.</string>
+    <string name="ins_no_scan_t">Пора проверить память</string>
+    <string name="ins_no_scan_b">Последнее сканирование было %1$d дн. назад.</string>
+    <string name="ins_no_scan_never_b">Вы ещё не сканировали память.</string>
+    <string name="ins_ram_t">Нехватка оперативной памяти</string>
+    <string name="ins_ram_b">Доступно лишь %1$d%% RAM (%2$s), поэтому Android закрывает фоновые приложения, и они перезагружаются при возврате.</string>
+    <string name="ins_hot_t">Устройство горячее</string>
+    <string name="ins_hot_b">Температура батареи %1$s. Нагрев ускоряет износ батареи и заставляет Android снижать частоты процессора (троттлинг).</string>
+    <string name="ins_warm_t">Устройство тёплое</string>
+    <string name="ins_warm_b">Температура батареи %1$s. Кратковременно это нормально, но постоянный нагрев изнашивает батарею.</string>
+    <string name="ins_battery_health_t">Проблема с батареей</string>
+    <string name="ins_battery_health_b">Батарея сообщает: %1$s. Это аппаратное состояние, которое нельзя исправить программно.</string>
+    <string name="ins_battery_low_t">Низкий заряд</string>
+    <string name="ins_battery_low_b">Осталось %1$d%%, энергосбережение выключено.</string>
+    <string name="ins_drain_t">Быстрый разряд</string>
+    <string name="ins_drain_b">В среднем батарея теряет %1$s%% в час без зарядки. При лёгком использовании обычно 3–6%%/ч.</string>
+    <string name="ins_hot_charging_t">Нагрев при зарядке</string>
+    <string name="ins_hot_charging_b">За неделю батарея нагревалась до %1$s во время зарядки.</string>
+    <string name="ins_often_full_t" formatted="false">Часто заряжается до 100%</string>
+    <string name="ins_often_full_b">%1$d из %2$d сеансов зарядки закончились на 100%%. Длительное хранение на 100%% ускоряет износ.</string>
+    <string name="ins_deep_discharge_t">Глубокие разряды</string>
+    <string name="ins_deep_discharge_b">Батарея опускалась ниже 15%% раз за неделю: %1$d.</string>
+    <string name="ins_wear_t">Износ батареи</string>
+    <string name="ins_wear_b">Оценка износа %1$d%%: около %2$d мА·ч из исходных %3$d мА·ч.</string>
+    <string name="ins_unused_t">Неиспользуемые приложения</string>
+    <string name="ins_unused_b">%1$d приложений не открывались больше 30 дней. Вместе они занимают %2$s.</string>
+    <string name="ins_privacy_risk_t">Приложения с высоким риском</string>
+    <string name="ins_privacy_risk_b">У %1$d приложений сочетание чувствительных разрешений (камера, микрофон, местоположение, SMS…).</string>
+    <string name="ins_a11y_t">Включены службы спецвозможностей</string>
+    <string name="ins_a11y_b">Сторонних приложений, которые могут читать экран и действовать за вас: %1$d. Оставьте только доверенные.</string>
+    <string name="ins_unused_sensitive_t">Неиспользуемые приложения с доступом</string>
+    <string name="ins_unused_sensitive_b">%1$d приложений, которые вы месяц не открывали, сохраняют доступ к камере, микрофону, местоположению, контактам или SMS.</string>
+    <string name="ins_no_lock_t">Нет блокировки экрана</string>
+    <string name="ins_no_lock_b">Любой, кто возьмёт телефон, получит доступ к данным. Блокировка экрана также включает шифрование памяти.</string>
+    <string name="ins_patch_t">Устаревшее обновление безопасности</string>
+    <string name="ins_patch_b">Последнему установленному патчу безопасности %1$d дн.</string>
+    <string name="ins_usb_t">Включена отладка по USB</string>
+    <string name="ins_usb_b">Подключённый компьютер может устанавливать приложения или читать данные. Отключите, если не занимаетесь разработкой.</string>
+    <string name="ins_grant_usage_t">Откройте анализ приложений</string>
+    <string name="ins_grant_usage_b">Доступ к статистике позволит измерять размеры приложений и кэша и находить неиспользуемые приложения. Это необязательно.</string>
+    <string name="ins_grant_storage_t">Разрешите доступ к файлам</string>
+    <string name="ins_grant_storage_b">Без доступа к файлам OPTIMA не сможет искать крупные файлы, дубликаты и мусор.</string>
+    <string name="ins_all_good_t">Всё в порядке</string>
+    <string name="ins_all_good_b">Существенных проблем не найдено. Индекс здоровья: %1$d/100.</string>
+    <string name="history_title">История и отчёты</string>
+    <string name="history_tab_report">Неделя</string>
+    <string name="history_tab_charts">Графики</string>
+    <string name="history_tab_log">Журнал</string>
+    <string name="history_building">Формируем отчёт…</string>
+    <string name="history_scans">Сканирования</string>
+    <string name="history_cleanups">Очистки</string>
+    <string name="history_no_scans">Сканирований пока нет</string>
+    <string name="history_no_cleanups">Очисток пока нет</string>
+    <string name="history_scan_detail">Найдено %1$s · файлов: %2$d · здоровье: %3$s</string>
+    <string name="history_cleanup_detail">%1$s · объектов: %2$d · %3$s</string>
+    <string name="history_free_storage">Свободное место</string>
+    <string name="history_no_data_title">Пока мало данных</string>
+    <string name="range_24h">24 ч</string>
+    <string name="range_7d">7 дней</string>
+    <string name="range_30d">30 дней</string>
+    <string name="method_deleted">Удалено</string>
+    <string name="method_trashed">В корзину</string>
+    <string name="method_system">Удалено через Android</string>
+    <string name="method_app_cache">Кэш OPTIMA</string>
+    <string name="method_system_cache">Системная очистка кэша</string>
+    <string name="report_title">Еженедельный отчёт</string>
+    <string name="report_period">%1$s — %2$s</string>
+    <string name="report_freed">освобождено за неделю</string>
+    <string name="report_scans">Сканирований</string>
+    <string name="report_cleanups">Очисток</string>
+    <string name="report_storage_change">Изменение свободного места</string>
+    <string name="report_health">Состояние устройства</string>
+    <string name="report_avg_temp">Средняя температура</string>
+    <string name="report_max_temp">Макс. температура</string>
+    <string name="report_temp_vs_prev">к прошлой неделе</string>
+    <string name="report_avg_ram">Средняя загрузка RAM</string>
+    <string name="report_avg_drain">Средний разряд</string>
+    <string name="report_charges">Сеансов зарядки</string>
+    <string name="report_games">Игровые сессии</string>
+    <string name="report_games_value">%1$d · %2$s</string>
+    <string name="report_samples">Замеров</string>
+    <string name="report_no_samples">За неделю нет фоновых замеров. Проверьте, что фоновый мониторинг включён в настройках.</string>
+    <string name="report_share_text">Еженедельный отчёт OPTIMA\nОсвобождено: %1$s\nСканирований: %2$d, очисток: %3$d\nСредняя температура: %4$s, макс.: %5$s\nСеансов зарядки: %6$d\nЗамеров: %7$d</string>
+    <string name="profile_title">Профиль</string>
+    <string name="profile_subtitle">Устройство, инструменты и настройки</string>
+    <string name="profile_android">Android %1$s · API %2$d</string>
+    <string name="profile_tools">Инструменты</string>
+    <string name="profile_app">Приложение</string>
+    <string name="profile_history_desc">Сканирования, очистки, температура, отчёт</string>
+    <string name="profile_game_desc">Подготовка телефона и контроль нагрева</string>
+    <string name="profile_assistant_desc">Объяснения и план оптимизации</string>
+    <string name="profile_privacy_desc">Разрешения и безопасность устройства</string>
+    <string name="profile_battery_desc">Заряд, состояние и статистика</string>
+    <string name="profile_version">Версия %1$s</string>
+    <string name="settings_title">Настройки</string>
+    <string name="settings_language">Язык</string>
+    <string name="lang_system">Системный</string>
+    <string name="lang_ru">Русский</string>
+    <string name="lang_en">English</string>
+    <string name="settings_monitoring">Мониторинг и уведомления</string>
+    <string name="settings_background">Фоновый мониторинг</string>
+    <string name="settings_background_desc">Записывает батарею, температуру, RAM и память каждые ~15 мин для истории и статистики</string>
+    <string name="settings_overheat">Предупреждения о перегреве</string>
+    <string name="settings_overheat_desc">Уведомлять, если батарея выше %1$d°C</string>
+    <string name="settings_weekly">Еженедельный отчёт</string>
+    <string name="settings_weekly_desc">Итоги каждое воскресенье вечером</string>
+    <string name="settings_allow_notifications">Разрешить уведомления</string>
+    <string name="settings_cleaning">Очистка</string>
+    <string name="settings_large_threshold">Размер крупного файла</string>
+    <string name="settings_old_downloads">Загрузки считаются старыми через</string>
+    <string name="settings_trash">Перемещать в корзину вместо удаления</string>
+    <string name="settings_trash_desc">Можно восстановить в течение 30 дней (Android 11+). Место освобождается после очистки корзины.</string>
+    <string name="settings_trash_unavailable">Системная корзина доступна на Android 11 и новее.</string>
+    <string name="settings_not_set">Не указана</string>
+    <string name="settings_data">Данные</string>
+    <string name="settings_data_desc">Вся история хранится только на этом устройстве.</string>
+    <string name="settings_clear_history">Очистить историю</string>
+    <string name="settings_clear_history_confirm">Удалить все сканирования, очистки, замеры и игровые сессии? Избранные игры и настройки сохранятся.</string>
+    <string name="permissions_title">Разрешения</string>
+    <string name="permissions_intro">OPTIMA запрашивает только то, что нужно конкретной функции, и каждая функция работает в ограниченном режиме без разрешения. Вот зачем нужно каждое.</string>
+    <string name="perm_granted">Разрешено</string>
+    <string name="perm_not_granted">Не разрешено</string>
+    <string name="perm_item_media">Фото, видео, аудио</string>
+    <string name="perm_item_media_desc">Анализ хранилища, крупные файлы и дубликаты среди медиа.</string>
+    <string name="perm_item_all_files">Доступ ко всем файлам</string>
+    <string name="perm_item_all_files_desc">Необязательное глубокое сканирование: документы, загрузки, временные файлы, логи, пустые папки и системная очистка кэша.</string>
+    <string name="perm_item_usage">Доступ к статистике использования</string>
+    <string name="perm_item_usage_desc">Реальные размеры приложений, данных и кэша, даты использования, неиспользуемые и недавно активные приложения.</string>
+    <string name="perm_item_notifications">Уведомления</string>
+    <string name="perm_item_notifications_desc">Еженедельный отчёт, предупреждения о перегреве и мониторинг игрового режима.</string>
+    <string name="perm_item_dnd">Доступ к режиму «Не беспокоить»</string>
+    <string name="perm_item_dnd_desc">Игровой режим отключает уведомления на время игры и восстанавливает прежний режим.</string>
+    <string name="perm_item_write_settings">Изменение системных настроек</string>
+    <string name="perm_item_write_settings_desc">Игровой режим может включить максимальную яркость на время игры и затем восстановить её.</string>
+    <string name="perm_item_packages">Список установленных приложений</string>
+    <string name="perm_item_packages_desc">Выдаётся при установке. Нужен менеджеру приложений и центру приватности.</string>
+    <string name="perm_item_uninstall">Запрос удаления приложений</string>
+    <string name="perm_item_uninstall_desc">Выдаётся при установке. Открывает системный диалог удаления — Android всегда спрашивает подтверждение.</string>
+    <string name="about_title">О приложении и ограничения</string>
+    <string name="about_text">OPTIMA анализирует телефон с помощью настоящих Android API, безопасно очищает память и объясняет, что действительно влияет на скорость, нагрев и время работы.</string>
+    <string name="about_principles">Принципы</string>
+    <string name="about_limits">Что запрещает Android (и что делает OPTIMA вместо этого)</string>
+    <string name="about_privacy">Конфиденциальность</string>
+    <string name="about_privacy_text">У OPTIMA нет разрешения на доступ к интернету. Все замеры, история и анализ остаются на устройстве. Ничего не собирается и не отправляется.</string>
+    <string-array name="about_principles">
+        <item>Каждое значение получено из настоящего Android API — без имитации «ускорения», «охлаждения» и фиктивных процентов.</item>
+        <item>Ничего не удаляется без подтверждения; при доступе к медиа Android дополнительно показывает свой диалог.</item>
+        <item>Только нужные функции разрешения, каждое с объяснением; без разрешения функция работает в ограниченном режиме.</item>
+        <item>Честное сообщение, если устройство не предоставляет показатель.</item>
+    </string-array>
+    <string-array name="about_limits">
+        <item>Ускорители RAM: на современном Android приложение не может освободить память других приложений. OPTIMA показывает нехватку памяти и недавно активные приложения, которые можно остановить в настройках.</item>
+        <item>Загрузка CPU в %: файл /proc/stat закрыт для приложений с Android 8. OPTIMA показывает реальные частоты ядер и тепловой запас Android.</item>
+        <item>Кэш других приложений: сторонние приложения не могут его удалять. OPTIMA измеряет его и открывает системный диалог очистки (Android 11+, доступ ко всем файлам).</item>
+        <item>Частоту процессора, охлаждение и ёмкость батареи нельзя изменить программно. Игровой режим вместо этого готовит телефон и следит за нагревом.</item>
+        <item>Ток батареи, число циклов и датчики CPU зависят от производителя; недоступные значения так и помечены.</item>
+        <item>Фоновые замеры выполняются не чаще ~15 минут; в режиме Doze Android может их откладывать.</item>
+    </string-array>
+    <string-array name="ins_storage_steps">
+        <item>Запустите полное сканирование и удалите дубликаты, старые загрузки и установщики.</item>
+        <item>Просмотрите крупные видео — при необходимости сначала перенесите их на компьютер или в облако.</item>
+        <item>Очистите кэш самых больших приложений в их настройках.</item>
+        <item>Удалите приложения, которыми не пользуетесь.</item>
+    </string-array>
+    <string-array name="ins_junk_steps">
+        <item>Откройте результаты сканирования.</item>
+        <item>Проверьте каждый раздел и оставьте нужное.</item>
+        <item>Нажмите «Удалить» и подтвердите.</item>
+    </string-array>
+    <string-array name="ins_duplicates_steps">
+        <item>Откройте раздел «Дубликаты».</item>
+        <item>При выборе раздела в каждой группе сохраняется самая старая копия.</item>
+        <item>Удалите лишние копии.</item>
+    </string-array>
+    <string-array name="ins_large_steps">
+        <item>Откройте «Крупные файлы».</item>
+        <item>Сохраните копии того, что нужно.</item>
+        <item>Удалите остальное.</item>
+    </string-array>
+    <string-array name="ins_downloads_steps">
+        <item>Откройте «Старые загрузки».</item>
+        <item>Оставьте нужные документы.</item>
+        <item>Удалите остальное.</item>
+    </string-array>
+    <string-array name="ins_apk_steps">
+        <item>Откройте «Установщики APK».</item>
+        <item>Удалите установщики уже установленных приложений.</item>
+    </string-array>
+    <string-array name="ins_no_scan_steps">
+        <item>Запустите полное сканирование — это займёт около минуты.</item>
+        <item>Проверьте результаты перед удалением.</item>
+    </string-array>
+    <string-array name="ins_ram_steps">
+        <item>Закройте неиспользуемые приложения на экране недавних приложений.</item>
+        <item>Найдите приложения, постоянно работающие в фоне, и ограничьте их в настройках.</item>
+        <item>Удалите тяжёлые редко используемые приложения — меньше фоновых служб, больше свободной RAM.</item>
+        <item>Перезагрузите телефон, если он работает неделями без перезапуска.</item>
+    </string-array>
+    <string-array name="ins_hot_steps">
+        <item>Прервите игру, навигацию или съёмку видео на несколько минут.</item>
+        <item>Отключите зарядку и снимите чехол.</item>
+        <item>Уберите телефон из-под прямых солнечных лучей.</item>
+        <item>Уменьшите яркость экрана.</item>
+    </string-array>
+    <string-array name="ins_warm_steps">
+        <item>Не играйте в тяжёлые игры во время зарядки.</item>
+        <item>Снимайте толстый чехол при долгой нагрузке.</item>
+    </string-array>
+    <string-array name="ins_battery_health_steps">
+        <item>Не используйте быструю зарядку до проверки батареи.</item>
+        <item>Обратитесь в авторизованный сервисный центр — неисправная батарея может быть опасна.</item>
+    </string-array>
+    <string-array name="ins_battery_low_steps">
+        <item>Включите энергосбережение.</item>
+        <item>Уменьшите яркость и закройте тяжёлые приложения.</item>
+        <item>Подключите зарядку при возможности.</item>
+    </string-array>
+    <string-array name="ins_drain_steps">
+        <item>Откройте «Расход батареи» и найдите самые энергоёмкие приложения.</item>
+        <item>Ограничьте для них фоновую активность.</item>
+        <item>Уменьшите яркость и время отключения экрана.</item>
+        <item>Отключите геолокацию для приложений, которым она не нужна.</item>
+    </string-array>
+    <string-array name="ins_hot_charging_steps">
+        <item>Не играйте и не снимайте видео во время зарядки.</item>
+        <item>Заряжайте без чехла на твёрдой поверхности.</item>
+        <item>Используйте оригинальное зарядное устройство и кабель.</item>
+    </string-array>
+    <string-array name="ins_often_full_steps">
+        <item>Включите адаптивную или защитную зарядку, если она есть (Настройки → Батарея).</item>
+        <item>По возможности отключайте зарядку на 80–90%.</item>
+    </string-array>
+    <string-array name="ins_deep_discharge_steps">
+        <item>Ставьте на зарядку до падения ниже 20%.</item>
+        <item>Включите автоматическое энергосбережение на 20% в системных настройках.</item>
+    </string-array>
+    <string-array name="ins_wear_steps">
+        <item>Избегайте нагрева и длительного хранения на 100%.</item>
+        <item>Если время работы не устраивает, рассмотрите замену батареи в сервисном центре.</item>
+    </string-array>
+    <string-array name="ins_unused_steps">
+        <item>Откройте список неиспользуемых приложений.</item>
+        <item>Удалите ненужное — это освободит память и фоновые ресурсы.</item>
+    </string-array>
+    <string-array name="ins_privacy_risk_steps">
+        <item>Откройте центр приватности и проверьте приложения с высоким риском.</item>
+        <item>Отзовите разрешения, не нужные для функций приложения.</item>
+        <item>Для местоположения, камеры и микрофона выбирайте «Только во время использования».</item>
+    </string-array>
+    <string-array name="ins_a11y_steps">
+        <item>Откройте настройки специальных возможностей.</item>
+        <item>Отключите службы приложений, которым вы не доверяете полностью.</item>
+    </string-array>
+    <string-array name="ins_unused_sensitive_steps">
+        <item>Откройте центр приватности.</item>
+        <item>Отзовите доступ к камере, микрофону и местоположению у неиспользуемых приложений или удалите их.</item>
+    </string-array>
+    <string-array name="ins_no_lock_steps">
+        <item>Откройте настройки безопасности.</item>
+        <item>Установите PIN, графический ключ или пароль (затем можно добавить отпечаток или лицо).</item>
+    </string-array>
+    <string-array name="ins_patch_steps">
+        <item>Откройте Настройки → Система → Обновление системы и установите доступные обновления.</item>
+        <item>Если обновления больше не приходят, устройство не получает исправлений безопасности — будьте осторожны с неизвестными приложениями и ссылками.</item>
+    </string-array>
+    <string-array name="ins_usb_steps">
+        <item>Откройте параметры разработчика.</item>
+        <item>Отключите отладку по USB.</item>
+    </string-array>
+    <string-array name="ins_grant_usage_steps">
+        <item>Нажмите кнопку, чтобы открыть доступ к статистике использования.</item>
+        <item>Найдите OPTIMA и включите переключатель.</item>
+        <item>Вернитесь в приложение.</item>
+    </string-array>
+    <string-array name="ins_grant_storage_steps">
+        <item>Откройте «Разрешения».</item>
+        <item>Разрешите доступ к фото и медиа (и при желании ко всем файлам).</item>
+    </string-array>
+    <string-array name="ins_all_good_steps">
+        <item>Запускайте сканирование примерно раз в неделю.</item>
+        <item>Оставьте фоновый мониторинг включённым, чтобы видеть динамику.</item>
+    </string-array>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Optima" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/optima_background</item>
+        <item name="android:statusBarColor">@color/optima_background</item>
+        <item name="android:navigationBarColor">@color/optima_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="colorPrimary">@color/optima_accent</item>
+        <item name="colorAccent">@color/optima_accent2</item>
+    </style>
+</resources>
