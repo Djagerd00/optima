@@ -34,6 +34,7 @@ class SettingsRepositoryImpl(context: Context) : SettingsRepository {
         val designCapacity = intPreferencesKey("design_capacity")
         val gameDnd = booleanPreferencesKey("game_dnd")
         val gameMaxBrightness = booleanPreferencesKey("game_max_brightness")
+        val autoClean = booleanPreferencesKey("auto_clean")
         val restoreFilter = intPreferencesKey("restore_filter")
         val restoreBrightness = intPreferencesKey("restore_brightness")
         val restoreBrightnessMode = intPreferencesKey("restore_brightness_mode")
@@ -56,6 +57,7 @@ class SettingsRepositoryImpl(context: Context) : SettingsRepository {
             designCapacityMah = p[Keys.designCapacity] ?: d.designCapacityMah,
             gameDnd = p[Keys.gameDnd] ?: d.gameDnd,
             gameMaxBrightness = p[Keys.gameMaxBrightness] ?: d.gameMaxBrightness,
+            autoClean = p[Keys.autoClean] ?: d.autoClean,
         )
     }
 
@@ -75,6 +77,7 @@ class SettingsRepositoryImpl(context: Context) : SettingsRepository {
                 designCapacityMah = p[Keys.designCapacity] ?: d.designCapacityMah,
                 gameDnd = p[Keys.gameDnd] ?: d.gameDnd,
                 gameMaxBrightness = p[Keys.gameMaxBrightness] ?: d.gameMaxBrightness,
+                autoClean = p[Keys.autoClean] ?: d.autoClean,
             )
             val n = transform(current)
             p[Keys.backgroundMonitoring] = n.backgroundMonitoring
@@ -87,6 +90,7 @@ class SettingsRepositoryImpl(context: Context) : SettingsRepository {
             p[Keys.designCapacity] = n.designCapacityMah
             p[Keys.gameDnd] = n.gameDnd
             p[Keys.gameMaxBrightness] = n.gameMaxBrightness
+            p[Keys.autoClean] = n.autoClean
         }
     }
 

@@ -26,7 +26,7 @@ class OptimaApp : Application() {
         // Keep background jobs in sync with the user's settings.
         appScope.launch {
             container.settingsRepository.settings
-                .map { it.backgroundMonitoring to it.weeklyReport }
+                .map { Triple(it.backgroundMonitoring, it.weeklyReport, it.autoClean) }
                 .distinctUntilChanged()
                 .collect { WorkScheduler.apply(this@OptimaApp, container.settingsRepository.current()) }
         }

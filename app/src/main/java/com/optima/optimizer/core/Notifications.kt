@@ -19,6 +19,7 @@ object Notifications {
     const val ID_GAME_MONITOR = 1001
     const val ID_OVERHEAT = 1002
     const val ID_WEEKLY = 1003
+    const val ID_AUTOCLEAN = 1004
 
     const val EXTRA_DESTINATION = "destination"
 

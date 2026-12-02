@@ -5,6 +5,7 @@ import com.optima.optimizer.core.Permissions
 import com.optima.optimizer.data.apps.AppsRepositoryImpl
 import com.optima.optimizer.data.apps.PrivacyRepositoryImpl
 import com.optima.optimizer.data.apps.UsageStatsReader
+import com.optima.optimizer.data.boost.BoostEngine
 import com.optima.optimizer.data.db.OptimaDatabase
 import com.optima.optimizer.data.files.CacheInspector
 import com.optima.optimizer.data.files.FileDeletionService
@@ -74,6 +75,9 @@ class AppContainer(context: Context) {
     val privacyRepository: PrivacyRepository by lazy { PrivacyRepositoryImpl(app, usageReader) }
     val gameRepository: GameRepository by lazy { GameRepositoryImpl(database) }
     val gameProfileController: GameProfileController by lazy { GameProfileController(app, settingsRepository) }
+    val boostEngine: BoostEngine by lazy {
+        BoostEngine(app, storageRepository, deletionService, cacheInspector, usageReader, historyRepository)
+    }
 
     val healthCalculator = HealthScoreCalculator()
     val insightEngine = InsightEngine()

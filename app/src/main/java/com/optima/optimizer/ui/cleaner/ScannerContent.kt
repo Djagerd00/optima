@@ -357,7 +357,7 @@ fun FileRow(file: FileItem, selected: Boolean, onToggle: () -> Unit, onOpen: () 
         verticalAlignment = Alignment.CenterVertically,
     ) {
         OptimaCheckbox(selected, { onToggle() })
-        IconBadge(categoryIcon(file.category), categoryColor(file.category), 34.dp)
+        FileThumbnail(file, 40.dp)
         Spacer(Modifier.width(10.dp))
         Column(Modifier.weight(1f)) {
             Text(file.name, style = MaterialTheme.typography.bodyMedium, maxLines = 1, overflow = TextOverflow.Ellipsis)

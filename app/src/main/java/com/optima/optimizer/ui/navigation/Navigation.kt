@@ -19,6 +19,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
@@ -34,6 +35,7 @@ import androidx.navigation.navArgument
 import com.optima.optimizer.R
 import com.optima.optimizer.ui.apps.AppsScreen
 import com.optima.optimizer.ui.assistant.AssistantScreen
+import com.optima.optimizer.ui.boost.BoostScreen
 import com.optima.optimizer.ui.cleaner.CleanerScreen
 import com.optima.optimizer.ui.cleaner.FilesScreen
 import com.optima.optimizer.ui.dashboard.DashboardScreen
@@ -44,6 +46,7 @@ import com.optima.optimizer.ui.profile.AboutScreen
 import com.optima.optimizer.ui.profile.PermissionsScreen
 import com.optima.optimizer.ui.profile.ProfileScreen
 import com.optima.optimizer.ui.profile.SettingsScreen
+import com.optima.optimizer.ui.components.optimaBackground
 import com.optima.optimizer.ui.theme.OptimaColors
 import com.optima.optimizer.ui.theme.OptimaIcons
 
@@ -60,6 +63,8 @@ object Routes {
     const val SETTINGS = "settings"
     const val PERMISSIONS = "permissions"
     const val ABOUT = "about"
+    const val BOOST = "boost"
+    const val SCAN = "scan"
 
     fun cleaner(tab: Int = 0, autoScan: Boolean = false) = "$CLEANER?tab=$tab&autoscan=$autoScan"
     fun performance(tab: Int = 0) = "$PERFORMANCE?tab=$tab"
@@ -111,14 +116,16 @@ fun OptimaRoot(startDestination: String?, onDestinationConsumed: () -> Unit) {
         val destination = startDestination ?: return@LaunchedEffect
         when (destination) {
             Routes.PERFORMANCE -> navigator.openTab(Routes.performance(), restore = false)
-            Routes.HISTORY, Routes.GAME -> navigator.open(destination)
+            Routes.HISTORY, Routes.GAME, Routes.BOOST -> navigator.open(destination)
+            Routes.SCAN -> navigator.openTab(Routes.cleaner(0, autoScan = true), restore = false)
         }
         onDestinationConsumed()
     }
 
     CompositionLocalProvider(LocalNavigator provides navigator) {
         Scaffold(
-            containerColor = OptimaColors.Background,
+            modifier = Modifier.optimaBackground(),
+            containerColor = Color.Transparent,
             contentWindowInsets = WindowInsets(0, 0, 0, 0),
             bottomBar = {
                 if (showBottomBar) {
@@ -206,6 +213,7 @@ fun OptimaRoot(startDestination: String?, onDestinationConsumed: () -> Unit) {
                 composable(Routes.SETTINGS) { SettingsScreen() }
                 composable(Routes.PERMISSIONS) { PermissionsScreen() }
                 composable(Routes.ABOUT) { AboutScreen() }
+                composable(Routes.BOOST) { BoostScreen() }
             }
         }
     }

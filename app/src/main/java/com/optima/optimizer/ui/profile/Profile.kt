@@ -100,6 +100,7 @@ fun ProfileScreen() {
         item { SectionTitle(stringResource(R.string.profile_tools)) }
         item {
             OptimaCard(contentPadding = PaddingValues(horizontal = 12.dp, vertical = 6.dp)) {
+                ListRow(stringResource(R.string.boost_title), subtitle = stringResource(R.string.profile_boost_desc), icon = OptimaIcons.Bolt, iconTint = OptimaColors.Accent2, onClick = { navigator.open(Routes.BOOST) })
                 ListRow(stringResource(R.string.history_title), subtitle = stringResource(R.string.profile_history_desc), icon = OptimaIcons.History, onClick = { navigator.open(Routes.HISTORY) })
                 ListRow(stringResource(R.string.game_title), subtitle = stringResource(R.string.profile_game_desc), icon = OptimaIcons.Game, iconTint = OptimaColors.Violet, onClick = { navigator.open(Routes.GAME) })
                 ListRow(stringResource(R.string.assistant_title), subtitle = stringResource(R.string.profile_assistant_desc), icon = OptimaIcons.Assistant, iconTint = OptimaColors.Accent2, onClick = { navigator.open(Routes.ASSISTANT) })
@@ -202,6 +203,16 @@ fun SettingsScreen() {
                     Text(stringResource(R.string.settings_old_downloads), style = MaterialTheme.typography.titleMedium)
                     ChipChoice(listOf(30, 60, 90), settings.oldDownloadsDays, { context.getString(R.string.days_value, it) }) { v -> update { it.copy(oldDownloadsDays = v) } }
                     Spacer(Modifier.height(6.dp))
+                    val fullAccess = Permissions.hasAllFilesAccess(context)
+                    SettingSwitch(
+                        stringResource(R.string.settings_autoclean), settings.autoClean && fullAccess,
+                        { v ->
+                            if (fullAccess) update { it.copy(autoClean = v) }
+                            else navigator.open(Routes.PERMISSIONS)
+                        },
+                        subtitle = stringResource(if (fullAccess) R.string.settings_autoclean_desc else R.string.settings_autoclean_needs_full),
+                        icon = OptimaIcons.DeleteSweep,
+                    )
                     SettingSwitch(
                         stringResource(R.string.settings_trash), settings.useTrash && Build.VERSION.SDK_INT >= 30, { v -> update { it.copy(useTrash = v) } },
                         subtitle = stringResource(if (Build.VERSION.SDK_INT >= 30) R.string.settings_trash_desc else R.string.settings_trash_unavailable),
@@ -368,6 +379,10 @@ fun AboutScreen() {
             item { BulletCard(R.array.about_principles) }
             item { SectionTitle(stringResource(R.string.about_limits)) }
             item { BulletCard(R.array.about_limits) }
+            item { SectionTitle(stringResource(R.string.about_quick_access)) }
+            item {
+                OptimaCard { Text(stringResource(R.string.about_quick_access_text), style = MaterialTheme.typography.bodyMedium, color = OptimaColors.TextSecondary) }
+            }
             item { SectionTitle(stringResource(R.string.about_privacy)) }
             item {
                 OptimaCard { Text(stringResource(R.string.about_privacy_text), style = MaterialTheme.typography.bodyMedium, color = OptimaColors.TextSecondary) }

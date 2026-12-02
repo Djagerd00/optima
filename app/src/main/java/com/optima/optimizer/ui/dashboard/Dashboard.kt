@@ -49,7 +49,11 @@ import com.optima.optimizer.ui.common.formatDateTime
 import com.optima.optimizer.ui.common.formatTemp
 import com.optima.optimizer.ui.common.optimaViewModel
 import com.optima.optimizer.ui.common.percent
+import com.optima.optimizer.ui.components.AnimatedNumber
 import com.optima.optimizer.ui.components.CircularGauge
+import com.optima.optimizer.ui.components.GradientButton
+import com.optima.optimizer.ui.components.SecondaryButton
+import com.optima.optimizer.ui.components.glow
 import com.optima.optimizer.ui.components.LinearMeter
 import com.optima.optimizer.ui.components.LoadingBox
 import com.optima.optimizer.ui.components.MetricTile
@@ -106,6 +110,7 @@ class DashboardViewModel(private val c: AppContainer) : ViewModel() {
             // First run does the deep analysis (apps + privacy); later refreshes reuse it.
             val deep = c.privacyRepository.lastReport.value == null
             insights.value = c.insightEngine.build(c.diagnostics(snap, deep))
+            runCatching { com.optima.optimizer.data.widget.OptimaWidget.updateAll(c.appContext) }
         }
     }
 }
@@ -142,10 +147,16 @@ fun DashboardScreen() {
         item { HealthCard(health) }
         item {
             Column {
-                PrimaryButton(
+                GradientButton(
+                    text = stringResource(R.string.boost_button),
+                    onClick = { navigator.open(Routes.BOOST) },
+                    icon = OptimaIcons.Bolt,
+                )
+                Spacer(Modifier.height(10.dp))
+                SecondaryButton(
                     text = stringResource(R.string.dashboard_full_scan),
                     onClick = { navigator.openTab(Routes.cleaner(0, autoScan = true), restore = false) },
-                    icon = OptimaIcons.Clean,
+                    icon = OptimaIcons.Search,
                     modifier = Modifier.fillMaxWidth(),
                 )
                 Spacer(Modifier.height(6.dp))
@@ -182,9 +193,12 @@ private fun HealthCard(health: HealthScore) {
     val color = OptimaColors.forScore(health.total)
     OptimaCard(onClick = { showFormula = !showFormula }) {
         Row(verticalAlignment = Alignment.CenterVertically) {
-            CircularGauge(fraction = health.total / 100f, size = 150.dp, strokeWidth = 12.dp) {
+            CircularGauge(
+                fraction = health.total / 100f, size = 150.dp, strokeWidth = 12.dp,
+                modifier = Modifier.glow(color, 0.7f, 0.28f),
+            ) {
                 Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                    Text("${health.total}", style = MaterialTheme.typography.displayLarge.merge(NumberStyle))
+                    AnimatedNumber(health.total, MaterialTheme.typography.displayLarge)
                     Text(
                         stringResource(
                             when (health.grade) {

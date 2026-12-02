@@ -11,6 +11,8 @@ data class AppSettings(
     val designCapacityMah: Int = 0,
     val gameDnd: Boolean = true,
     val gameMaxBrightness: Boolean = false,
+    /** Weekly automatic removal of regenerable junk (temp files, thumbnails, logs). Off by default. */
+    val autoClean: Boolean = false,
 )
 
 /** Values saved before Game Mode changed system settings, so they can be restored. */

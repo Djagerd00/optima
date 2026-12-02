@@ -496,7 +496,7 @@ fun DetailScaffold(
 ) {
     Scaffold(
         modifier = modifier,
-        containerColor = OptimaColors.Background,
+        containerColor = Color.Transparent,
         topBar = {
             TopAppBar(
                 title = { Text(title, style = MaterialTheme.typography.titleLarge, maxLines = 1, overflow = TextOverflow.Ellipsis) },
